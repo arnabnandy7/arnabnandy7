@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-04 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 17.0 | 15.6 | 64 | 7.6 | 5 |
 | 2026-12-04 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 16.6 | 15.4 | 66 | 7.2 | 5 |
 | 2026-12-04 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.3 | 14.9 | 67 | 7.6 | 5 |
 | 2026-12-04 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 16.0 | 14.8 | 67 | 6.5 | 6 |
@@ -71,11 +70,12 @@
 | 2026-12-04 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.0 | 20.9 | 52 | 8.3 | 2 |
 | 2026-12-04 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.5 | 22.2 | 47 | 9.0 | 1 |
 | 2026-12-04 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.9 | 23.3 | 42 | 10.1 | 1 |
+| 2026-12-04 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.3 | 23.6 | 40 | 10.1 | 1 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.26 | 📈 H: ₹104.7 | 📉 L: ₹100.62 <br>♦ ETH: ₹166671.1 | 📈 H: ₹170000.4 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5455368.0 | 📈 H: ₹6091301.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹52000.01 | 📈 H: ₹57584.55 | 📉 L: ₹52000.01 <br></p>
+<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.27 | 📈 H: ₹104.7 | 📉 L: ₹100.65 <br>♦ ETH: ₹170000.6 | 📈 H: ₹170000.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5560000.0 | 📈 H: ₹6091301.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹52448.4 | 📈 H: ₹57584.55 | 📉 L: ₹52000.01 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I only function on coffee and denial, and I'm out of coffee. 🛑❌ 
+  Luckily, I have procrastination insurance. It covers me for situations like this. 🛑❌ 
 </p>
 
 </details>
