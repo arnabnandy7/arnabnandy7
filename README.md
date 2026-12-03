@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-03 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.6 | 18.9 | 59 | 6.1 | 3 |
-| 2026-12-03 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.0 | 18.1 | 60 | 6.8 | 3 |
 | 2026-12-03 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 17.4 | 62 | 7.2 | 4 |
 | 2026-12-04 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 18.0 | 16.8 | 63 | 7.2 | 4 |
 | 2026-12-04 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 17.5 | 16.2 | 64 | 7.6 | 4 |
@@ -71,11 +69,13 @@
 | 2026-12-04 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.3 | 14.9 | 67 | 7.6 | 5 |
 | 2026-12-04 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 16.0 | 14.8 | 67 | 6.5 | 6 |
 | 2026-12-04 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 16.9 | 15.9 | 66 | 6.1 | 5 |
+| 2026-12-04 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.5 | 17.6 | 62 | 6.5 | 4 |
+| 2026-12-04 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.3 | 19.3 | 57 | 7.6 | 3 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.8 | 📈 H: ₹104.7 | 📉 L: ₹100.21 <br>♦ ETH: ₹164254.6 | 📈 H: ₹171694.1 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5596307.0 | 📈 H: ₹6126686.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹52350.27 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
+<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.04 | 📈 H: ₹104.7 | 📉 L: ₹100.35 <br>♦ ETH: ₹167707.9 | 📈 H: ₹171485.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5797202.0 | 📈 H: ₹6126686.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹53572.47 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
