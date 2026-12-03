@@ -46,8 +46,8 @@
 
 <p align="center">Kolkata, India - 03/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/night/146.png" alt="Smoke weather icon"/><br/>
-  Smoke (ধোঁয়া)
+  <img src="https://cdn.weatherapi.com/weather/64x64/night/125.png" alt="Haze weather icon"/><br/>
+  Haze (ধোঁয়াশা)
 </p>
 <p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 12:33 AM, Set: 12:46 PM)  <br>🌅 <strong>Sunrise:</strong> 06:01 AM | <strong>Sunset:</strong> 04:51 PM  <br>💨 <strong>Wind:</strong> 10.4 kph | 💧 <strong>Humidity:</strong> 51% | 🌡️ <strong>Feels Like:</strong> 23.4 °C</p>
 
@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-03 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 17.4 | 62 | 7.2 | 4 |
-| 2026-12-04 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 18.0 | 16.8 | 63 | 7.2 | 4 |
 | 2026-12-04 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 17.5 | 16.2 | 64 | 7.6 | 4 |
 | 2026-12-04 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 17.0 | 15.6 | 64 | 7.6 | 5 |
 | 2026-12-04 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 16.6 | 15.4 | 66 | 7.2 | 5 |
@@ -71,11 +69,13 @@
 | 2026-12-04 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 16.9 | 15.9 | 66 | 6.1 | 5 |
 | 2026-12-04 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.5 | 17.6 | 62 | 6.5 | 4 |
 | 2026-12-04 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.3 | 19.3 | 57 | 7.6 | 3 |
+| 2026-12-04 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.0 | 20.9 | 52 | 8.3 | 2 |
+| 2026-12-04 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.5 | 22.2 | 47 | 9.0 | 1 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.11 | 📈 H: ₹104.7 | 📉 L: ₹100.42 <br>♦ ETH: ₹166671.1 | 📈 H: ₹171485.4 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5799980.0 | 📈 H: ₹6126670.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹53570.0 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
+<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹103.02 | 📈 H: ₹104.7 | 📉 L: ₹100.55 <br>♦ ETH: ₹164254.6 | 📈 H: ₹170000.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5354652.0 | 📈 H: ₹6126670.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹52902.99 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  My boss told me to only say yes to salary raises, so no to everything else. 🛑❌ 
+  I only function on coffee and denial, and I'm out of coffee. 🛑❌ 
 </p>
 
 </details>
