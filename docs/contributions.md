@@ -6,6 +6,8 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/jbangdev.png?size=24" width="24" height="24" alt="jbangdev avatar"> [jbangdev/jbang-devkitman](https://github.com/jbangdev/jbang-devkitman) | [#115 - fix: prefer relative symbolic links](https://github.com/jbangdev/jbang-devkitman/pull/115) | 2026-12-03 |
+| <img src="https://github.com/cognizant-ai-lab.png?size=24" width="24" height="24" alt="cognizant-ai-lab avatar"> [cognizant-ai-lab/neuro-san-ui](https://github.com/cognizant-ai-lab/neuro-san-ui) | [#621 - Allow choosing a network name when publishing](https://github.com/cognizant-ai-lab/neuro-san-ui/pull/621) | 2026-12-03 |
 | <img src="https://github.com/Azure.png?size=24" width="24" height="24" alt="Azure avatar"> [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [#51255 - Fix alias handling in concurrent Cosmos sorted queries](https://github.com/Azure/azure-sdk-for-java/pull/51255) | 2026-12-02 |
 | <img src="https://github.com/jbangdev.png?size=24" width="24" height="24" alt="jbangdev avatar"> [jbangdev/jbang](https://github.com/jbangdev/jbang) | [#2615 - fix: support runtime locales in native image](https://github.com/jbangdev/jbang/pull/2615) | 2026-11-28 |
 | <img src="https://github.com/jbangdev.png?size=24" width="24" height="24" alt="jbangdev avatar"> [jbangdev/jbang](https://github.com/jbangdev/jbang) | [#2620 - feat: prefer relative symbolic links](https://github.com/jbangdev/jbang/pull/2620) | 2026-11-28 |
