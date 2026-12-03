@@ -75,7 +75,7 @@
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.04 | 📈 H: ₹104.7 | 📉 L: ₹100.35 <br>♦ ETH: ₹167707.9 | 📈 H: ₹171485.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5797202.0 | 📈 H: ₹6126686.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹53572.47 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
+<p align="center">🪙 USDC: ₹103.0 | 📈 H: ₹104.44 | 📉 L: ₹101.93 <br>💵 USDT: ₹102.11 | 📈 H: ₹104.7 | 📉 L: ₹100.42 <br>♦ ETH: ₹166671.1 | 📈 H: ₹171485.4 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5799980.0 | 📈 H: ₹6126670.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹53570.0 | 📈 H: ₹57584.55 | 📉 L: ₹52316.04 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm experiencing JOMO (Joy Of Missing Out) for this event. 🛑❌ 
+  My boss told me to only say yes to salary raises, so no to everything else. 🛑❌ 
 </p>
 
 </details>
