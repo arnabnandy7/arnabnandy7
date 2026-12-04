@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-04 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.4 | 24.7 | 41 | 7.6 | 1 |
-| 2026-12-04 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.6 | 24.3 | 39 | 8.3 | 1 |
-| 2026-12-04 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.6 | 23.6 | 44 | 7.6 | 1 |
-| 2026-12-04 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.9 | 22.4 | 51 | 6.5 | 2 |
-| 2026-12-04 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.5 | 21.2 | 56 | 5.4 | 3 |
-| 2026-12-04 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.7 | 20.5 | 58 | 4.7 | 3 |
-| 2026-12-04 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 20.0 | 19.9 | 60 | 4.3 | 3 |
-| 2026-12-04 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 19.4 | 19.1 | 62 | 4.7 | 4 |
-| 2026-12-04 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 19.0 | 18.8 | 63 | 4.0 | 4 |
+| 2026-12-04 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.6 | 24.3 | 40 | 8.3 | 1 |
+| 2026-12-04 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.6 | 23.7 | 44 | 7.6 | 1 |
+| 2026-12-04 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.0 | 22.5 | 51 | 6.5 | 2 |
+| 2026-12-04 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.6 | 21.4 | 56 | 5.0 | 3 |
+| 2026-12-04 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.8 | 20.6 | 58 | 4.7 | 3 |
+| 2026-12-04 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.1 | 20.0 | 61 | 4.3 | 4 |
+| 2026-12-04 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.4 | 19.2 | 63 | 4.7 | 4 |
+| 2026-12-04 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 19.0 | 18.9 | 63 | 4.0 | 4 |
 | 2026-12-04 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 18.7 | 18.4 | 64 | 4.3 | 4 |
+| 2026-12-04 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 18.3 | 17.9 | 65 | 4.3 | 4 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹102.81 | 📈 H: ₹104.44 | 📉 L: ₹102.05 <br>💵 USDT: ₹102.52 | 📈 H: ₹104.7 | 📉 L: ₹101.33 <br>♦ ETH: ₹160561.7 | 📈 H: ₹170000.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5380000.0 | 📈 H: ₹5850000.0 | 📉 L: ₹5250002.0 <br>⚡ BNB: ₹52000.01 | 📈 H: ₹55004.14 | 📉 L: ₹52000.0 <br></p>
+<p align="center">🪙 USDC: ₹102.81 | 📈 H: ₹104.44 | 📉 L: ₹102.05 <br>💵 USDT: ₹102.23 | 📈 H: ₹104.7 | 📉 L: ₹101.36 <br>♦ ETH: ₹159895.9 | 📈 H: ₹170000.6 | 📉 L: ₹155500.0 <br>₿ BTC: ₹5250001.0 | 📈 H: ₹5849994.0 | 📉 L: ₹5250001.0 <br>⚡ BNB: ₹52000.09 | 📈 H: ₹55000.0 | 📉 L: ₹52000.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
