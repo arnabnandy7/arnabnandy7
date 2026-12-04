@@ -46,10 +46,10 @@
 
 <p align="center">Kolkata, India - 04/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/night/125.png" alt="Haze weather icon"/><br/>
-  Haze (ধোঁয়াশা)
+  <img src="https://cdn.weatherapi.com/weather/64x64/night/146.png" alt="Smoke weather icon"/><br/>
+  Smoke (ধোঁয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 01:31 AM, Set: 01:22 PM)  <br>🌅 <strong>Sunrise:</strong> 06:01 AM | <strong>Sunset:</strong> 04:51 PM  <br>💨 <strong>Wind:</strong> 5.8 kph | 💧 <strong>Humidity:</strong> 66% | 🌡️ <strong>Feels Like:</strong> 16.9 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 01:31 AM, Set: 01:22 PM)  <br>🌅 <strong>Sunrise:</strong> 06:01 AM | <strong>Sunset:</strong> 04:51 PM  <br>💨 <strong>Wind:</strong> 5.4 kph | 💧 <strong>Humidity:</strong> 67% | 🌡️ <strong>Feels Like:</strong> 17.2 °C</p>
 
 <p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 271.9 <strong>PM10:</strong> 275.7</p>
 
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-05 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 17.2 | 16.5 | 68 | 5.8 | 5 |
-| 2026-12-05 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.8 | 16.0 | 69 | 6.1 | 6 |
-| 2026-12-05 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.4 | 15.5 | 71 | 6.5 | 6 |
-| 2026-12-05 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.0 | 14.9 | 72 | 7.2 | 6 |
-| 2026-12-05 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 16.9 | 16.0 | 71 | 7.2 | 6 |
-| 2026-12-05 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 18.6 | 18.0 | 66 | 6.5 | 5 |
-| 2026-12-05 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.4 | 20.0 | 61 | 6.5 | 4 |
-| 2026-12-05 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.3 | 21.7 | 54 | 7.2 | 3 |
-| 2026-12-05 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 23.9 | 23.0 | 48 | 8.3 | 2 |
-| 2026-12-05 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 25.3 | 24.4 | 43 | 9.0 | 1 |
+| 2026-12-05 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 17.0 | 16.2 | 71 | 6.5 | 6 |
+| 2026-12-05 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.6 | 15.8 | 72 | 6.5 | 6 |
+| 2026-12-05 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 16.2 | 15.3 | 73 | 7.2 | 7 |
+| 2026-12-05 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 17.1 | 16.4 | 71 | 6.8 | 6 |
+| 2026-12-05 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 18.7 | 18.2 | 67 | 6.8 | 5 |
+| 2026-12-05 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.5 | 20.2 | 62 | 6.5 | 4 |
+| 2026-12-05 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.3 | 21.9 | 55 | 7.2 | 3 |
+| 2026-12-05 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 23.9 | 23.2 | 49 | 7.9 | 2 |
+| 2026-12-05 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 25.3 | 24.6 | 43 | 8.3 | 1 |
+| 2026-12-05 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 25.7 | 25.1 | 43 | 9.0 | 1 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.57 | 📈 H: ₹103.0 | 📉 L: ₹100.57 <br>💵 USDT: ₹101.31 | 📈 H: ₹103.9 | 📉 L: ₹100.78 <br>♦ ETH: ₹156817.9 | 📈 H: ₹170000.6 | 📉 L: ₹156817.9 <br>₿ BTC: ₹5000000.0 | 📈 H: ₹5688190.0 | 📉 L: ₹5000000.0 <br>⚡ BNB: ₹49000.01 | 📈 H: ₹53612.83 | 📉 L: ₹49000.01 <br></p>
+<p align="center">🪙 USDC: ₹102.9 | 📈 H: ₹102.9 | 📉 L: ₹100.57 <br>💵 USDT: ₹101.37 | 📈 H: ₹103.9 | 📉 L: ₹100.78 <br>♦ ETH: ₹156916.4 | 📈 H: ₹170000.6 | 📉 L: ₹156742.9 <br>₿ BTC: ₹5050553.0 | 📈 H: ₹5688190.0 | 📉 L: ₹4901576.0 <br>⚡ BNB: ₹49000.01 | 📈 H: ₹53612.83 | 📉 L: ₹49000.01 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
