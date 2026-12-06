@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 03:29 AM, Set: 02:41 PM)  <br>🌅 <strong>Sunrise:</strong> 06:03 AM | <strong>Sunset:</strong> 04:51 PM  <br>💨 <strong>Wind:</strong> 6.5 kph | 💧 <strong>Humidity:</strong> 81% | 🌡️ <strong>Feels Like:</strong> 19.0 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 03:29 AM, Set: 02:41 PM)  <br>🌅 <strong>Sunrise:</strong> 06:03 AM | <strong>Sunset:</strong> 04:51 PM  <br>💨 <strong>Wind:</strong> 6.1 kph | 💧 <strong>Humidity:</strong> 82% | 🌡️ <strong>Feels Like:</strong> 18.8 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 126.7 <strong>PM10:</strong> 127.6</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 122.5 <strong>PM10:</strong> 123.4</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-07 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.1 | 18.8 | 84 | 5.4 | 11 |
 | 2026-12-07 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 17.9 | 18.6 | 85 | 5.0 | 11 |
 | 2026-12-07 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.8 | 19.8 | 83 | 4.7 | 10 |
 | 2026-12-07 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.4 | 21.7 | 77 | 4.7 | 8 |
@@ -71,11 +70,12 @@
 | 2026-12-07 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.2 | 27.3 | 45 | 8.3 | 1 |
 | 2026-12-07 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.5 | 27.5 | 43 | 8.6 | 1 |
 | 2026-12-07 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.7 | 27.6 | 43 | 9.0 | 1 |
+| 2026-12-07 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.7 | 27.6 | 42 | 9.7 | 1 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹103.55 | 📈 H: ₹103.6 | 📉 L: ₹103.11 <br>💵 USDT: ₹103.65 | 📈 H: ₹105.28 | 📉 L: ₹102.01 <br>♦ ETH: ₹152766.9 | 📈 H: ₹154999.9 | 📉 L: ₹136628.8 <br>₿ BTC: ₹4806198.0 | 📈 H: ₹4930000.0 | 📉 L: ₹4426726.0 <br>⚡ BNB: ₹47447.48 | 📈 H: ₹49101.86 | 📉 L: ₹43570.0 <br></p>
+<p align="center">🪙 USDC: ₹103.55 | 📈 H: ₹103.6 | 📉 L: ₹103.11 <br>💵 USDT: ₹103.76 | 📈 H: ₹105.28 | 📉 L: ₹102.01 <br>♦ ETH: ₹151868.6 | 📈 H: ₹154999.9 | 📉 L: ₹136628.8 <br>₿ BTC: ₹4841296.0 | 📈 H: ₹4930000.0 | 📉 L: ₹4426726.0 <br>⚡ BNB: ₹47447.48 | 📈 H: ₹49101.86 | 📉 L: ₹43570.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
