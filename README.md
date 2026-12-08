@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 05:30 AM, Set: 04:17 PM)  <br>🌅 <strong>Sunrise:</strong> 06:04 AM | <strong>Sunset:</strong> 04:52 PM  <br>💨 <strong>Wind:</strong> 13.3 kph | 💧 <strong>Humidity:</strong> 35% | 🌡️ <strong>Feels Like:</strong> 24.6 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 05:30 AM, Set: 04:17 PM)  <br>🌅 <strong>Sunrise:</strong> 06:04 AM | <strong>Sunset:</strong> 04:52 PM  <br>💨 <strong>Wind:</strong> 13.0 kph | 💧 <strong>Humidity:</strong> 34% | 🌡️ <strong>Feels Like:</strong> 24.6 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy for sensitive group <strong>PM2.5:</strong> 59.8 <strong>PM10:</strong> 63.1</p>
+<p align="center"><strong>AQI:</strong> Unhealthy for sensitive group <strong>PM2.5:</strong> 55.1 <strong>PM10:</strong> 57.7</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-08 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 26.9 | 24.5 | 33 | 12.2 | 1 |
-| 2026-12-08 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.8 | 24.3 | 39 | 9.4 | 1 |
-| 2026-12-08 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.2 | 23.6 | 45 | 5.8 | 1 |
-| 2026-12-08 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.8 | 22.8 | 50 | 2.9 | 2 |
-| 2026-12-08 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.0 | 22.2 | 52 | 1.8 | 2 |
-| 2026-12-08 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.1 | 21.4 | 55 | 1.8 | 3 |
-| 2026-12-08 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.3 | 20.5 | 58 | 1.8 | 3 |
-| 2026-12-08 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.7 | 19.9 | 60 | 2.2 | 3 |
-| 2026-12-08 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.2 | 19.2 | 61 | 2.5 | 4 |
-| 2026-12-08 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.8 | 18.5 | 62 | 3.2 | 4 |
+| 2026-12-08 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.9 | 24.2 | 38 | 9.7 | 1 |
+| 2026-12-08 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.3 | 23.6 | 44 | 6.1 | 1 |
+| 2026-12-08 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.9 | 22.7 | 48 | 3.6 | 2 |
+| 2026-12-08 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.1 | 22.2 | 51 | 1.8 | 2 |
+| 2026-12-08 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.3 | 21.5 | 54 | 1.1 | 2 |
+| 2026-12-08 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.4 | 20.8 | 57 | 0.7 | 3 |
+| 2026-12-08 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.8 | 20.1 | 59 | 1.1 | 3 |
+| 2026-12-08 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.3 | 19.5 | 61 | 1.1 | 4 |
+| 2026-12-08 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.7 | 18.8 | 62 | 1.8 | 4 |
+| 2026-12-09 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 18.4 | 18.2 | 63 | 3.2 | 4 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹101.48 | 📈 H: ₹104.8 | 📉 L: ₹101.48 <br>💵 USDT: ₹102.01 | 📈 H: ₹103.92 | 📉 L: ₹101.5 <br>♦ ETH: ₹148782.7 | 📈 H: ₹155359.4 | 📉 L: ₹147460.1 <br>₿ BTC: ₹4855025.0 | 📈 H: ₹4999999.0 | 📉 L: ₹4755849.0 <br>⚡ BNB: ₹46195.89 | 📈 H: ₹49011.1 | 📉 L: ₹46195.7 <br></p>
+<p align="center">🪙 USDC: ₹101.56 | 📈 H: ₹104.8 | 📉 L: ₹101.48 <br>💵 USDT: ₹101.75 | 📈 H: ₹103.92 | 📉 L: ₹101.5 <br>♦ ETH: ₹148001.1 | 📈 H: ₹155359.4 | 📉 L: ₹147400.1 <br>₿ BTC: ₹4855020.0 | 📈 H: ₹4999999.0 | 📉 L: ₹4755849.0 <br>⚡ BNB: ₹46195.89 | 📈 H: ₹49011.1 | 📉 L: ₹46195.7 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I rolled the dice and it came up 'no'. 🛑❌ 
+  I don't have enough mana for that quest. 🛑❌ 
 </p>
 
 </details>
