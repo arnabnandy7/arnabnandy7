@@ -6,6 +6,7 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/Stirling-Tools.png?size=24" width="24" height="24" alt="Stirling-Tools avatar"> [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | [#7024 - Fix image signature sizing across zoom and repeated placements](https://github.com/Stirling-Tools/Stirling-PDF/pull/7024) | 2026-12-08 |
 | <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent-experimental](https://github.com/embabel/embabel-agent-experimental) | [#54 - chore: pin Guava to 33.7.2-jre for CVE-2026-102554](https://github.com/embabel/embabel-agent-experimental/pull/54) | 2026-12-05 |
 | <img src="https://github.com/cognizant-ai-lab.png?size=24" width="24" height="24" alt="cognizant-ai-lab avatar"> [cognizant-ai-lab/neuro-san-ui](https://github.com/cognizant-ai-lab/neuro-san-ui) | [#628 - Clarify keyboard editing hint for agent nodes](https://github.com/cognizant-ai-lab/neuro-san-ui/pull/628) | 2026-12-03 |
 | <img src="https://github.com/jbangdev.png?size=24" width="24" height="24" alt="jbangdev avatar"> [jbangdev/jbang-devkitman](https://github.com/jbangdev/jbang-devkitman) | [#115 - fix: prefer relative symbolic links](https://github.com/jbangdev/jbang-devkitman/pull/115) | 2026-12-03 |
