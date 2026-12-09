@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-09 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.2 | 26.0 | 40 | 10.4 | 1 |
-| 2026-12-09 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.6 | 26.1 | 37 | 10.1 | 1 |
 | 2026-12-09 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.8 | 26.1 | 35 | 9.7 | 1 |
 | 2026-12-09 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.8 | 26.0 | 33 | 9.4 | 1 |
 | 2026-12-09 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 26.7 | 25.5 | 37 | 7.9 | 1 |
@@ -71,11 +69,13 @@
 | 2026-12-09 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.6 | 22.7 | 52 | 2.9 | 2 |
 | 2026-12-09 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.8 | 22.1 | 54 | 2.2 | 2 |
 | 2026-12-09 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.1 | 21.4 | 56 | 1.8 | 3 |
+| 2026-12-09 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.6 | 20.9 | 58 | 1.8 | 3 |
+| 2026-12-09 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.1 | 20.4 | 60 | 1.8 | 3 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.88 | 📈 H: ₹101.56 | 📉 L: ₹100.16 <br>💵 USDT: ₹101.01 | 📈 H: ₹102.63 | 📉 L: ₹100.61 <br>♦ ETH: ₹147189.1 | 📈 H: ₹153794.5 | 📉 L: ₹144100.4 <br>₿ BTC: ₹4852394.0 | 📈 H: ₹4947651.0 | 📉 L: ₹4700002.0 <br>⚡ BNB: ₹45500.0 | 📈 H: ₹46381.73 | 📉 L: ₹44456.92 <br></p>
+<p align="center">🪙 USDC: ₹100.99 | 📈 H: ₹101.56 | 📉 L: ₹100.16 <br>💵 USDT: ₹100.84 | 📈 H: ₹102.47 | 📉 L: ₹100.61 <br>♦ ETH: ₹147523.3 | 📈 H: ₹153794.5 | 📉 L: ₹144100.4 <br>₿ BTC: ₹4816888.0 | 📈 H: ₹4925625.0 | 📉 L: ₹4700002.0 <br>⚡ BNB: ₹45040.87 | 📈 H: ₹46381.73 | 📉 L: ₹44456.92 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  Even my shadow decided to stay home, so I will too. 🛑❌ 
+  I know how much this matters, but I can’t give it the attention it deserves. 🛑❌ 
 </p>
 
 </details>
