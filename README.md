@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 79% | 🌡️ <strong>Feels Like:</strong> 20.7 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 79% | 🌡️ <strong>Feels Like:</strong> 20.6 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 151.8 <strong>PM10:</strong> 154.6</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 146.7 <strong>PM10:</strong> 149.9</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-12 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.0 | 20.5 | 80 | 1.8 | 10 |
 | 2026-12-12 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.9 | 20.4 | 81 | 1.4 | 11 |
 | 2026-12-12 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 19.7 | 21.4 | 81 | 2.2 | 11 |
 | 2026-12-12 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.2 | 23.1 | 78 | 2.5 | 10 |
@@ -71,11 +70,12 @@
 | 2026-12-12 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.3 | 28.3 | 59 | 4.3 | 13 |
 | 2026-12-12 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.8 | 28.8 | 56 | 4.0 | 12 |
 | 2026-12-12 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.2 | 29.1 | 54 | 4.0 | 10 |
+| 2026-12-12 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.5 | 29.3 | 52 | 3.6 | 10 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.0 | 📈 H: ₹101.1 | 📉 L: ₹100.0 <br>💵 USDT: ₹101.49 | 📈 H: ₹101.75 | 📉 L: ₹100.03 <br>♦ ETH: ₹145752.8 | 📈 H: ₹149429.7 | 📉 L: ₹144237.4 <br>₿ BTC: ₹4779488.0 | 📈 H: ₹4855613.0 | 📉 L: ₹4638016.0 <br>⚡ BNB: ₹45717.56 | 📈 H: ₹45717.56 | 📉 L: ₹44217.41 <br></p>
+<p align="center">🪙 USDC: ₹100.0 | 📈 H: ₹101.1 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.42 | 📈 H: ₹101.75 | 📉 L: ₹100.03 <br>♦ ETH: ₹145752.8 | 📈 H: ₹149429.7 | 📉 L: ₹144237.4 <br>₿ BTC: ₹4779488.0 | 📈 H: ₹4855613.0 | 📉 L: ₹4638016.0 <br>⚡ BNB: ₹45717.56 | 📈 H: ₹45717.56 | 📉 L: ₹44217.41 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
