@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Sunny weather icon"/><br/>
   Sunny (রোদেলা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 56% | 🌡️ <strong>Feels Like:</strong> 24.4 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 5.8 kph | 💧 <strong>Humidity:</strong> 47% | 🌡️ <strong>Feels Like:</strong> 26.9 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 136.4 <strong>PM10:</strong> 140.6</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 115.9 <strong>PM10:</strong> 120.1</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-11 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 26.7 | 26.9 | 47 | 5.8 | 1 |
-| 2026-12-11 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.1 | 27.3 | 46 | 6.5 | 1 |
 | 2026-12-11 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.5 | 27.6 | 45 | 7.2 | 1 |
 | 2026-12-11 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.7 | 27.7 | 45 | 7.9 | 1 |
 | 2026-12-11 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 26.7 | 27.1 | 49 | 7.2 | 2 |
@@ -71,11 +69,13 @@
 | 2026-12-11 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.4 | 25.3 | 63 | 0.4 | 4 |
 | 2026-12-11 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 22.8 | 24.5 | 65 | 1.4 | 4 |
 | 2026-12-11 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 22.2 | 23.7 | 67 | 1.8 | 5 |
+| 2026-12-11 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 21.6 | 23.0 | 69 | 2.9 | 5 |
+| 2026-12-11 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 21.1 | 22.2 | 72 | 4.0 | 6 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.8 | 📈 H: ₹100.8 | 📉 L: ₹100.5 <br>💵 USDT: ₹100.62 | 📈 H: ₹101.63 | 📉 L: ₹99.85 <br>♦ ETH: ₹149341.5 | 📈 H: ₹152750.6 | 📉 L: ₹146719.1 <br>₿ BTC: ₹4726700.0 | 📈 H: ₹5027984.0 | 📉 L: ₹4700101.0 <br>⚡ BNB: ₹44454.63 | 📈 H: ₹45578.79 | 📉 L: ₹44217.41 <br></p>
+<p align="center">🪙 USDC: ₹100.5 | 📈 H: ₹100.8 | 📉 L: ₹100.5 <br>💵 USDT: ₹100.59 | 📈 H: ₹101.41 | 📉 L: ₹99.85 <br>♦ ETH: ₹147000.0 | 📈 H: ₹152195.2 | 📉 L: ₹146719.1 <br>₿ BTC: ₹4779063.0 | 📈 H: ₹4974983.0 | 📉 L: ₹4700101.0 <br>⚡ BNB: ₹44454.63 | 📈 H: ₹45578.79 | 📉 L: ₹44217.41 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm doing everyone a favor by sticking to what I'm good at: saying no. 🛑❌ 
+  I need to prioritize my priorities, which currently are sleeping and snacking. 🛑❌ 
 </p>
 
 </details>
