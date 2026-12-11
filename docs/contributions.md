@@ -6,6 +6,7 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/spring-projects.png?size=24" width="24" height="24" alt="spring-projects avatar"> [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | [#7559 - Update the default OpenAI chat model](https://github.com/spring-projects/spring-ai/pull/7559) | 2026-12-11 |
 | <img src="https://github.com/Stirling-Tools.png?size=24" width="24" height="24" alt="Stirling-Tools avatar"> [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | [#8291 - Privacy/analytics toggle](https://github.com/Stirling-Tools/Stirling-PDF/pull/8291) | 2026-12-08 |
 | <img src="https://github.com/Stirling-Tools.png?size=24" width="24" height="24" alt="Stirling-Tools avatar"> [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | [#7024 - Fix image signature sizing across zoom and repeated placements](https://github.com/Stirling-Tools/Stirling-PDF/pull/7024) | 2026-12-08 |
 | <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent-experimental](https://github.com/embabel/embabel-agent-experimental) | [#54 - chore: pin Guava to 33.7.2-jre for CVE-2026-102554](https://github.com/embabel/embabel-agent-experimental/pull/54) | 2026-12-05 |
