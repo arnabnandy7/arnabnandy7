@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 73% | 🌡️ <strong>Feels Like:</strong> 19.2 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:11 AM, Set: 07:02 PM)  <br>🌅 <strong>Sunrise:</strong> 06:06 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 61% | 🌡️ <strong>Feels Like:</strong> 22.8 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 238.0 <strong>PM10:</strong> 241.2</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 178.3 <strong>PM10:</strong> 182.1</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -75,7 +75,7 @@
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.8 | 📈 H: ₹100.8 | 📉 L: ₹100.5 <br>💵 USDT: ₹100.88 | 📈 H: ₹101.81 | 📉 L: ₹99.85 <br>♦ ETH: ₹148843.3 | 📈 H: ₹152750.6 | 📉 L: ₹146719.1 <br>₿ BTC: ₹4855328.0 | 📈 H: ₹5068824.0 | 📉 L: ₹4750001.0 <br>⚡ BNB: ₹44454.63 | 📈 H: ₹45578.79 | 📉 L: ₹44217.41 <br></p>
+<p align="center">🪙 USDC: ₹100.8 | 📈 H: ₹100.8 | 📉 L: ₹100.5 <br>💵 USDT: ₹101.3 | 📈 H: ₹101.78 | 📉 L: ₹99.85 <br>♦ ETH: ₹147000.1 | 📈 H: ₹152750.6 | 📉 L: ₹146719.1 <br>₿ BTC: ₹4700103.0 | 📈 H: ₹5037683.0 | 📉 L: ₹4700103.0 <br>⚡ BNB: ₹44454.63 | 📈 H: ₹45578.79 | 📉 L: ₹44217.41 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  All roads lead to me staying home. 🛑❌ 
+  I'm doing everyone a favor by sticking to what I'm good at: saying no. 🛑❌ 
 </p>
 
 </details>
