@@ -51,7 +51,7 @@
 </p>
 <p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 08:54 AM, Set: 07:57 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 81% | 🌡️ <strong>Feels Like:</strong> 21.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 205.8 <strong>PM10:</strong> 209.1</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 196.0 <strong>PM10:</strong> 198.4</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-12 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.2 | 23.1 | 78 | 2.5 | 10 |
-| 2026-12-12 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.6 | 24.9 | 75 | 2.9 | 10 |
-| 2026-12-12 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 24.3 | 26.7 | 70 | 2.9 | 16 |
-| 2026-12-12 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 25.9 | 27.8 | 64 | 2.5 | 12 |
-| 2026-12-12 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.3 | 28.3 | 59 | 4.3 | 13 |
+| 2026-12-12 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.7 | 25.0 | 75 | 2.9 | 10 |
+| 2026-12-12 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 24.3 | 26.8 | 70 | 2.9 | 15 |
+| 2026-12-12 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 25.9 | 27.7 | 64 | 2.9 | 13 |
+| 2026-12-12 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.3 | 28.4 | 59 | 4.3 | 11 |
 | 2026-12-12 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.8 | 28.8 | 56 | 4.0 | 12 |
-| 2026-12-12 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.2 | 29.1 | 54 | 4.0 | 10 |
-| 2026-12-12 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.5 | 29.3 | 52 | 3.6 | 10 |
-| 2026-12-12 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 27.8 | 28.8 | 56 | 2.5 | 3 |
-| 2026-12-12 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 26.7 | 28.1 | 62 | 1.1 | 4 |
+| 2026-12-12 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.2 | 29.1 | 54 | 4.0 | 9 |
+| 2026-12-12 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 28.5 | 29.3 | 52 | 3.6 | 3 |
+| 2026-12-12 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 27.8 | 28.8 | 56 | 2.9 | 3 |
+| 2026-12-12 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 26.7 | 28.1 | 62 | 1.4 | 4 |
+| 2026-12-12 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 25.2 | 27.6 | 68 | 3.2 | 5 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.0 | 📈 H: ₹101.1 | 📉 L: ₹100.0 <br>💵 USDT: ₹101.49 | 📈 H: ₹101.75 | 📉 L: ₹100.03 <br>♦ ETH: ₹146312.3 | 📈 H: ₹149429.7 | 📉 L: ₹144237.4 <br>₿ BTC: ₹4793227.0 | 📈 H: ₹4855613.0 | 📉 L: ₹4638016.0 <br>⚡ BNB: ₹45037.24 | 📈 H: ₹45717.56 | 📉 L: ₹44250.0 <br></p>
+<p align="center">🪙 USDC: ₹100.0 | 📈 H: ₹101.1 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.48 | 📈 H: ₹101.75 | 📉 L: ₹100.03 <br>♦ ETH: ₹146647.4 | 📈 H: ₹149429.7 | 📉 L: ₹144237.4 <br>₿ BTC: ₹4783646.0 | 📈 H: ₹4878020.0 | 📉 L: ₹4638016.0 <br>⚡ BNB: ₹45037.24 | 📈 H: ₹45717.56 | 📉 L: ₹44250.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
