@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-13 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.6 | 23.7 | 93 | 9.4 | 18 |
 | 2026-12-13 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.5 | 23.6 | 93 | 9.7 | 18 |
 | 2026-12-13 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/143.png) Mist | 21.4 | 23.5 | 94 | 9.7 | 22 |
 | 2026-12-13 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/143.png) Mist | 21.4 | 23.6 | 95 | 9.4 | 21 |
@@ -71,11 +70,12 @@
 | 2026-12-13 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 26.2 | 27.5 | 71 | 14.4 | 18 |
 | 2026-12-13 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.6 | 29.1 | 63 | 14.8 | 14 |
 | 2026-12-13 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.7 | 30.0 | 56 | 14.8 | 12 |
+| 2026-12-13 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 29.1 | 30.2 | 53 | 14.4 | 11 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.69 | 📈 H: ₹102.5 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.81 | 📈 H: ₹101.49 | 📉 L: ₹100.4 <br>♦ ETH: ₹147036.6 | 📈 H: ₹150811.5 | 📉 L: ₹145843.2 <br>₿ BTC: ₹4895623.0 | 📈 H: ₹4912599.0 | 📉 L: ₹4702001.0 <br>⚡ BNB: ₹45800.0 | 📈 H: ₹45800.0 | 📉 L: ₹45037.24 <br></p>
+<p align="center">🪙 USDC: ₹100.69 | 📈 H: ₹102.5 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.75 | 📈 H: ₹101.49 | 📉 L: ₹100.4 <br>♦ ETH: ₹147036.6 | 📈 H: ₹150811.5 | 📉 L: ₹145843.2 <br>₿ BTC: ₹4895623.0 | 📈 H: ₹4912599.0 | 📉 L: ₹4702001.0 <br>⚡ BNB: ₹45800.0 | 📈 H: ₹45800.0 | 📉 L: ₹45037.24 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm practicing my gaming skills; real life quests have to wait. 🛑❌ 
+  I used all my willpower just getting out of bed this morning. 🛑❌ 
 </p>
 
 </details>
