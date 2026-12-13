@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-13 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 23.4 | 25.4 | 87 | 11.5 | 28 |
-| 2026-12-13 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 24.7 | 26.3 | 81 | 13.7 | 27 |
 | 2026-12-13 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 26.1 | 27.5 | 72 | 13.7 | 21 |
 | 2026-12-13 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.5 | 29.1 | 64 | 14.0 | 17 |
 | 2026-12-13 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.7 | 30.1 | 57 | 14.4 | 17 |
@@ -71,11 +69,13 @@
 | 2026-12-13 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 29.1 | 29.9 | 52 | 13.7 | 17 |
 | 2026-12-13 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.6 | 28.8 | 59 | 13.0 | 26 |
 | 2026-12-13 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 26.0 | 27.2 | 68 | 11.9 | 41 |
+| 2026-12-13 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 24.2 | 25.6 | 77 | 11.5 | 52 |
+| 2026-12-13 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 23.3 | 25.1 | 81 | 9.4 | 52 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.69 | 📈 H: ₹102.5 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.96 | 📈 H: ₹101.49 | 📉 L: ₹100.4 <br>♦ ETH: ₹148550.0 | 📈 H: ₹150811.5 | 📉 L: ₹145843.2 <br>₿ BTC: ₹4895498.0 | 📈 H: ₹4912599.0 | 📉 L: ₹4768179.0 <br>⚡ BNB: ₹45800.0 | 📈 H: ₹45800.0 | 📉 L: ₹45037.24 <br></p>
+<p align="center">🪙 USDC: ₹100.69 | 📈 H: ₹102.5 | 📉 L: ₹100.0 <br>💵 USDT: ₹100.94 | 📈 H: ₹101.48 | 📉 L: ₹100.4 <br>♦ ETH: ₹147716.9 | 📈 H: ₹150811.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4852896.0 | 📈 H: ₹4912599.0 | 📉 L: ₹4768179.0 <br>⚡ BNB: ₹45800.0 | 📈 H: ₹45800.0 | 📉 L: ₹45037.24 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
