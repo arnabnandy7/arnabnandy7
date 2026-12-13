@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" alt="Patchy rain nearby weather icon"/><br/>
   Patchy rain nearby (কাছে বিক্ষিপ্ত বৃষ্টি)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 09:33 AM, Set: 08:50 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 13.3 kph | 💧 <strong>Humidity:</strong> 57% | 🌡️ <strong>Feels Like:</strong> 30.1 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 09:33 AM, Set: 08:50 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 11.9 kph | 💧 <strong>Humidity:</strong> 55% | 🌡️ <strong>Feels Like:</strong> 30.0 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 77.3 <strong>PM10:</strong> 84.3</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 77.3 <strong>PM10:</strong> 84.5</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-13 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 28.6 | 29.7 | 55 | 10.8 | 17 |
-| 2026-12-13 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.4 | 28.7 | 62 | 9.7 | 19 |
-| 2026-12-13 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 25.9 | 27.5 | 70 | 8.6 | 22 |
-| 2026-12-13 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 24.2 | 26.1 | 79 | 9.7 | 29 |
-| 2026-12-13 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 23.3 | 25.4 | 82 | 9.0 | 49 |
-| 2026-12-13 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 22.6 | 24.9 | 85 | 7.6 | 61 |
-| 2026-12-13 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/353.png) Light rain shower | 22.0 | 24.3 | 87 | 6.8 | 69 |
-| 2026-12-13 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/353.png) Light rain shower | 21.7 | 24.2 | 89 | 5.8 | 60 |
-| 2026-12-13 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.5 | 24.1 | 90 | 5.0 | 53 |
-| 2026-12-13 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.5 | 24.3 | 89 | 3.6 | 16 |
+| 2026-12-13 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 27.6 | 28.9 | 60 | 8.3 | 22 |
+| 2026-12-13 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/176.png) Patchy rain nearby | 25.9 | 27.8 | 69 | 6.5 | 36 |
+| 2026-12-13 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 24.1 | 26.5 | 78 | 7.2 | 51 |
+| 2026-12-13 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 23.3 | 25.7 | 82 | 7.2 | 51 |
+| 2026-12-13 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/353.png) Light rain shower | 22.7 | 25.2 | 85 | 6.5 | 47 |
+| 2026-12-13 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 22.1 | 24.5 | 88 | 6.5 | 57 |
+| 2026-12-13 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.7 | 24.4 | 89 | 5.0 | 66 |
+| 2026-12-13 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.5 | 24.1 | 89 | 5.0 | 50 |
+| 2026-12-13 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.5 | 24.2 | 88 | 4.0 | 25 |
+| 2026-12-14 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.4 | 23.8 | 87 | 4.7 | 24 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.43 | 📈 H: ₹102.5 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.85 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹151499.5 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4911314.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4795066.0 <br>⚡ BNB: ₹45848.24 | 📈 H: ₹46136.91 | 📉 L: ₹45283.61 <br></p>
+<p align="center">🪙 USDC: ₹100.43 | 📈 H: ₹102.5 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.43 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹151498.0 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4903203.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4795066.0 <br>⚡ BNB: ₹45896.54 | 📈 H: ₹46136.91 | 📉 L: ₹45283.61 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'd help, but my imaginary friend needs me more. 🛑❌ 
+  My fairy godmother said I should stay home or I'll turn into a pumpkin. 🛑❌ 
 </p>
 
 </details>
