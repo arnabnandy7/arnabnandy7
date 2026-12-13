@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-13 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 22.7 | 25.1 | 85 | 6.8 | 54 |
 | 2026-12-13 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 22.0 | 24.5 | 88 | 6.5 | 57 |
 | 2026-12-13 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.7 | 24.4 | 89 | 5.0 | 62 |
 | 2026-12-13 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.5 | 24.2 | 89 | 4.7 | 45 |
@@ -71,11 +70,12 @@
 | 2026-12-14 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.0 | 22.5 | 87 | 8.3 | 31 |
 | 2026-12-14 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 20.6 | 21.8 | 87 | 9.4 | 26 |
 | 2026-12-14 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 20.3 | 21.2 | 86 | 10.1 | 23 |
+| 2026-12-14 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.9 | 20.5 | 86 | 10.4 | 14 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.58 | 📈 H: ₹102.5 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.61 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹148500.3 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4821139.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹46136.0 | 📈 H: ₹46136.91 | 📉 L: ₹45283.61 <br></p>
+<p align="center">🪙 USDC: ₹100.58 | 📈 H: ₹102.5 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.61 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹148914.6 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4863645.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹46136.0 | 📈 H: ₹46136.91 | 📉 L: ₹45283.61 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
