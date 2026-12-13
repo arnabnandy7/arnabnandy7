@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/176.png" alt="Patchy rain nearby weather icon"/><br/>
   Patchy rain nearby (কাছে বিক্ষিপ্ত বৃষ্টি)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 09:33 AM, Set: 08:50 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 4.3 kph | 💧 <strong>Humidity:</strong> 88% | 🌡️ <strong>Feels Like:</strong> 24.7 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 09:33 AM, Set: 08:50 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 4.0 kph | 💧 <strong>Humidity:</strong> 89% | 🌡️ <strong>Feels Like:</strong> 24.3 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 74.7 <strong>PM10:</strong> 77.5</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 76.8 <strong>PM10:</strong> 78.9</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-13 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.5 | 24.3 | 88 | 2.9 | 27 |
 | 2026-12-14 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.4 | 24.1 | 87 | 3.2 | 22 |
 | 2026-12-14 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.3 | 23.5 | 87 | 5.4 | 24 |
 | 2026-12-14 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/176.png) Patchy rain nearby | 21.1 | 22.9 | 87 | 7.2 | 19 |
@@ -71,11 +70,12 @@
 | 2026-12-14 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 20.1 | 20.4 | 83 | 11.2 | 11 |
 | 2026-12-14 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 20.9 | 20.8 | 76 | 12.6 | 8 |
 | 2026-12-14 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 21.9 | 21.5 | 70 | 13.0 | 6 |
+| 2026-12-14 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.2 | 22.5 | 62 | 13.0 | 4 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.62 | 📈 H: ₹100.62 | 📉 L: ₹100.43 <br>💵 USDT: ₹101.24 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹150369.8 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4825800.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹45003.81 | 📈 H: ₹46136.91 | 📉 L: ₹45003.81 <br></p>
+<p align="center">🪙 USDC: ₹100.62 | 📈 H: ₹100.62 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.77 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹148623.1 | 📈 H: ₹151499.5 | 📉 L: ₹146730.6 <br>₿ BTC: ₹4892346.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹45300.0 | 📈 H: ₹46136.91 | 📉 L: ₹45003.81 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  If I go, who will hold down the fort? (The fort being my couch). 🛑❌ 
+  At my age, my give-a-darn is busted. 🛑❌ 
 </p>
 
 </details>
