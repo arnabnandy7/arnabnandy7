@@ -46,12 +46,12 @@
 
 <p align="center">Kolkata, India - 14/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/day/125.png" alt="Haze weather icon"/><br/>
-  Haze (ধোঁয়াশা)
+  <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Sunny weather icon"/><br/>
+  Sunny (রোদেলা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 09:33 AM, Set: 08:50 PM)  <br>🌅 <strong>Sunrise:</strong> 06:07 AM | <strong>Sunset:</strong> 04:53 PM  <br>💨 <strong>Wind:</strong> 10.4 kph | 💧 <strong>Humidity:</strong> 86% | 🌡️ <strong>Feels Like:</strong> 20.9 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 10:07 AM, Set: 09:41 PM)  <br>🌅 <strong>Sunrise:</strong> 06:08 AM | <strong>Sunset:</strong> 04:54 PM  <br>💨 <strong>Wind:</strong> 11.5 kph | 💧 <strong>Humidity:</strong> 83% | 🌡️ <strong>Feels Like:</strong> 20.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 94.8 <strong>PM10:</strong> 96.4</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 106.6 <strong>PM10:</strong> 108.0</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-14 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 21.1 | 20.8 | 75 | 13.0 | 7 |
 | 2026-12-14 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 21.8 | 20.9 | 68 | 14.4 | 5 |
 | 2026-12-14 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.9 | 21.8 | 61 | 14.0 | 4 |
 | 2026-12-14 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.9 | 22.7 | 54 | 13.3 | 2 |
@@ -71,11 +70,12 @@
 | 2026-12-14 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.6 | 24.8 | 43 | 10.8 | 1 |
 | 2026-12-14 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.7 | 23.5 | 46 | 10.1 | 1 |
 | 2026-12-14 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.4 | 22.6 | 50 | 7.9 | 2 |
+| 2026-12-14 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.9 | 21.1 | 54 | 7.2 | 2 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.62 | 📈 H: ₹100.62 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.62 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹148644.4 | 📈 H: ₹151499.5 | 📉 L: ₹147708.4 <br>₿ BTC: ₹4837001.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹45300.0 | 📈 H: ₹46136.91 | 📉 L: ₹45003.81 <br></p>
+<p align="center">🪙 USDC: ₹100.62 | 📈 H: ₹100.62 | 📉 L: ₹100.43 <br>💵 USDT: ₹101.0 | 📈 H: ₹101.44 | 📉 L: ₹100.21 <br>♦ ETH: ₹148501.3 | 📈 H: ₹151499.5 | 📉 L: ₹147708.4 <br>₿ BTC: ₹4857083.0 | 📈 H: ₹4967105.0 | 📉 L: ₹4821000.0 <br>⚡ BNB: ₹45300.0 | 📈 H: ₹46136.91 | 📉 L: ₹45003.81 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
