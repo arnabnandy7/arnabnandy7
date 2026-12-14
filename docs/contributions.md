@@ -6,6 +6,7 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/grafana.png?size=24" width="24" height="24" alt="grafana avatar"> [grafana/pyroscope-java](https://github.com/grafana/pyroscope-java) | [#370 - fix: remove legacy publishing repository](https://github.com/grafana/pyroscope-java/pull/370) | 2026-12-14 |
 | <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | [#2338 - Add configurable OpenAI Responses storage](https://github.com/embabel/embabel-agent/pull/2338) | 2026-12-12 |
 | <img src="https://github.com/spring-projects.png?size=24" width="24" height="24" alt="spring-projects avatar"> [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | [#7559 - Update the default OpenAI chat model](https://github.com/spring-projects/spring-ai/pull/7559) | 2026-12-11 |
 | <img src="https://github.com/Stirling-Tools.png?size=24" width="24" height="24" alt="Stirling-Tools avatar"> [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | [#8291 - Privacy/analytics toggle](https://github.com/Stirling-Tools/Stirling-PDF/pull/8291) | 2026-12-08 |
