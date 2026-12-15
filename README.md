@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-15 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 17.1 | 16.4 | 64 | 4.0 | 4 |
 | 2026-12-15 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 16.6 | 15.8 | 66 | 4.7 | 5 |
 | 2026-12-15 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 16.1 | 15.1 | 67 | 5.4 | 5 |
 | 2026-12-16 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 15.6 | 14.3 | 68 | 6.8 | 5 |
@@ -71,11 +70,12 @@
 | 2026-12-16 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 13.8 | 12.0 | 71 | 7.6 | 6 |
 | 2026-12-16 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 13.4 | 11.8 | 71 | 7.2 | 6 |
 | 2026-12-16 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 14.2 | 12.5 | 68 | 6.8 | 5 |
+| 2026-12-16 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 15.8 | 14.2 | 63 | 7.2 | 4 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.02 | 📈 H: ₹101.0 | 📉 L: ₹99.81 <br>💵 USDT: ₹100.63 | 📈 H: ₹101.78 | 📉 L: ₹100.0 <br>♦ ETH: ₹140026.5 | 📈 H: ₹148983.2 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4501464.0 | 📈 H: ₹4770195.0 | 📉 L: ₹4475000.0 <br>⚡ BNB: ₹43376.73 | 📈 H: ₹44493.36 | 📉 L: ₹42441.71 <br></p>
+<p align="center">🪙 USDC: ₹100.02 | 📈 H: ₹101.0 | 📉 L: ₹99.81 <br>💵 USDT: ₹100.07 | 📈 H: ₹101.78 | 📉 L: ₹100.0 <br>♦ ETH: ₹140026.5 | 📈 H: ₹148983.2 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4557307.0 | 📈 H: ₹4769978.0 | 📉 L: ₹4475000.0 <br>⚡ BNB: ₹43376.73 | 📈 H: ₹44493.36 | 📉 L: ₹42441.71 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
