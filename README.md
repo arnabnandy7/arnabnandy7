@@ -46,7 +46,7 @@
 
 <p align="center">Kolkata, India - 15/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
+  <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
 <p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 10:39 AM, Set: 10:31 PM)  <br>🌅 <strong>Sunrise:</strong> 06:08 AM | <strong>Sunset:</strong> 04:54 PM  <br>💨 <strong>Wind:</strong> 7.9 kph | 💧 <strong>Humidity:</strong> 43% | 🌡️ <strong>Feels Like:</strong> 20.6 °C</p>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-15 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.0 | 20.0 | 49 | 5.4 | 2 |
 | 2026-12-15 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.7 | 19.0 | 53 | 3.6 | 2 |
 | 2026-12-15 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.9 | 18.4 | 56 | 3.2 | 3 |
 | 2026-12-15 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.3 | 17.7 | 59 | 3.2 | 3 |
@@ -71,11 +70,12 @@
 | 2026-12-15 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 16.0 | 14.9 | 67 | 6.1 | 5 |
 | 2026-12-16 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 15.5 | 14.2 | 68 | 6.8 | 5 |
 | 2026-12-16 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 15.0 | 13.5 | 69 | 7.2 | 5 |
+| 2026-12-16 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 14.6 | 13.0 | 70 | 7.2 | 6 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹100.81 | 📈 H: ₹101.0 | 📉 L: ₹100.81 <br>💵 USDT: ₹100.99 | 📈 H: ₹101.78 | 📉 L: ₹100.16 <br>♦ ETH: ₹139642.4 | 📈 H: ₹149374.4 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4511569.0 | 📈 H: ₹4775721.0 | 📉 L: ₹4475000.0 <br>⚡ BNB: ₹42441.71 | 📈 H: ₹45650.35 | 📉 L: ₹42441.71 <br></p>
+<p align="center">🪙 USDC: ₹99.81 | 📈 H: ₹101.0 | 📉 L: ₹99.81 <br>💵 USDT: ₹100.9 | 📈 H: ₹101.78 | 📉 L: ₹100.16 <br>♦ ETH: ₹139867.2 | 📈 H: ₹149312.1 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4564404.0 | 📈 H: ₹4775398.0 | 📉 L: ₹4475000.0 <br>⚡ BNB: ₹43965.64 | 📈 H: ₹45650.35 | 📉 L: ₹42441.71 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
