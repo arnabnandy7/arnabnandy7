@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-15 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 16.5 | 14.2 | 57 | 9.0 | 3 |
-| 2026-12-15 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.1 | 15.8 | 51 | 9.4 | 2 |
 | 2026-12-15 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.7 | 17.3 | 46 | 10.1 | 1 |
 | 2026-12-15 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.1 | 18.5 | 42 | 10.8 | 1 |
 | 2026-12-15 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.4 | 19.6 | 38 | 10.8 | 1 |
@@ -71,11 +69,13 @@
 | 2026-12-15 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.2 | 20.6 | 36 | 10.1 | 1 |
 | 2026-12-15 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.3 | 20.2 | 40 | 9.0 | 1 |
 | 2026-12-15 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.0 | 19.5 | 46 | 6.5 | 1 |
+| 2026-12-15 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.6 | 18.4 | 51 | 5.0 | 2 |
+| 2026-12-15 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.8 | 17.7 | 54 | 4.7 | 2 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹101.0 | 📈 H: ₹101.0 | 📉 L: ₹100.43 <br>💵 USDT: ₹101.1 | 📈 H: ₹101.43 | 📉 L: ₹100.16 <br>♦ ETH: ₹142007.9 | 📈 H: ₹150497.8 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4662593.0 | 📈 H: ₹4857923.0 | 📉 L: ₹4560000.0 <br>⚡ BNB: ₹43980.0 | 📈 H: ₹45650.35 | 📉 L: ₹43980.0 <br></p>
+<p align="center">🪙 USDC: ₹101.0 | 📈 H: ₹101.0 | 📉 L: ₹100.43 <br>💵 USDT: ₹100.66 | 📈 H: ₹101.43 | 📉 L: ₹100.16 <br>♦ ETH: ₹141972.6 | 📈 H: ₹150497.8 | 📉 L: ₹137824.5 <br>₿ BTC: ₹4642386.0 | 📈 H: ₹4857923.0 | 📉 L: ₹4560000.0 <br>⚡ BNB: ₹43980.0 | 📈 H: ₹45650.35 | 📉 L: ₹43980.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
