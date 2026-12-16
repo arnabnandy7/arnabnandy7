@@ -6,6 +6,7 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/quarkusio.png?size=24" width="24" height="24" alt="quarkusio avatar"> [quarkusio/quarkus](https://github.com/quarkusio/quarkus) | [#56399 - Fix Jackson property access performance in native mode](https://github.com/quarkusio/quarkus/pull/56399) | 2026-12-16 |
 | <img src="https://github.com/scylladb.png?size=24" width="24" height="24" alt="scylladb avatar"> [scylladb/kafka-connect-scylladb](https://github.com/scylladb/kafka-connect-scylladb) | [#316 - Lowercase unquoted mapping targets and reject conflicting column mappings](https://github.com/scylladb/kafka-connect-scylladb/pull/316) | 2026-12-15 |
 | <img src="https://github.com/quarkusio.png?size=24" width="24" height="24" alt="quarkusio avatar"> [quarkusio/quarkus](https://github.com/quarkusio/quarkus) | [#59322 - Fix covariant sub-resource locator overrides in Quarkus REST](https://github.com/quarkusio/quarkus/pull/59322) | 2026-12-15 |
 | <img src="https://github.com/grafana.png?size=24" width="24" height="24" alt="grafana avatar"> [grafana/pyroscope-java](https://github.com/grafana/pyroscope-java) | [#370 - fix: remove legacy publishing repository](https://github.com/grafana/pyroscope-java/pull/370) | 2026-12-14 |
