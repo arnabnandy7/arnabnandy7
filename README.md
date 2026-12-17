@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Sunny weather icon"/><br/>
   Sunny (রোদেলা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> First Quarter (Rise: 11:39 AM, Set: Does not set today)  <br>🌅 <strong>Sunrise:</strong> 06:10 AM | <strong>Sunset:</strong> 04:55 PM  <br>💨 <strong>Wind:</strong> 6.8 kph | 💧 <strong>Humidity:</strong> 49% | 🌡️ <strong>Feels Like:</strong> 17.4 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> First Quarter (Rise: 11:39 AM, Set: Does not set today)  <br>🌅 <strong>Sunrise:</strong> 06:10 AM | <strong>Sunset:</strong> 04:55 PM  <br>💨 <strong>Wind:</strong> 6.8 kph | 💧 <strong>Humidity:</strong> 43% | 🌡️ <strong>Feels Like:</strong> 19.0 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 115.0 <strong>PM10:</strong> 118.0</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 92.4 <strong>PM10:</strong> 95.7</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-17 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.2 | 20.3 | 38 | 6.5 | 1 |
 | 2026-12-17 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.8 | 21.1 | 37 | 6.1 | 1 |
 | 2026-12-17 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.3 | 21.6 | 37 | 6.1 | 1 |
 | 2026-12-17 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.6 | 22.0 | 38 | 6.1 | 1 |
@@ -71,11 +70,12 @@
 | 2026-12-17 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.3 | 18.5 | 55 | 4.0 | 3 |
 | 2026-12-17 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.6 | 18.1 | 57 | 2.5 | 3 |
 | 2026-12-17 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 18.0 | 17.6 | 59 | 2.2 | 3 |
+| 2026-12-17 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 17.5 | 17.3 | 61 | 1.4 | 4 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹101.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹100.11 | 📈 H: ₹101.4 | 📉 L: ₹99.3 <br>♦ ETH: ₹139070.5 | 📈 H: ₹142330.1 | 📉 L: ₹131200.1 <br>₿ BTC: ₹4578172.0 | 📈 H: ₹4592040.0 | 📉 L: ₹4314499.0 <br>⚡ BNB: ₹43950.0 | 📈 H: ₹43993.55 | 📉 L: ₹42000.01 <br></p>
+<p align="center">🪙 USDC: ₹99.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹101.08 | 📈 H: ₹101.4 | 📉 L: ₹99.3 <br>♦ ETH: ₹142328.0 | 📈 H: ₹142330.1 | 📉 L: ₹131200.1 <br>₿ BTC: ₹4569814.0 | 📈 H: ₹4579967.0 | 📉 L: ₹4314499.0 <br>⚡ BNB: ₹43362.92 | 📈 H: ₹43993.55 | 📉 L: ₹42000.01 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
