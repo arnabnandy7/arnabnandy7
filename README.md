@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/146.png" alt="Smoke weather icon"/><br/>
   Smoke (ধোঁয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Crescent (Rise: 11:09 AM, Set: 11:20 PM)  <br>🌅 <strong>Sunrise:</strong> 06:09 AM | <strong>Sunset:</strong> 04:54 PM  <br>💨 <strong>Wind:</strong> 5.4 kph | 💧 <strong>Humidity:</strong> 69% | 🌡️ <strong>Feels Like:</strong> 11.8 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> First Quarter (Rise: 11:39 AM, Set: Does not set today)  <br>🌅 <strong>Sunrise:</strong> 06:10 AM | <strong>Sunset:</strong> 04:55 PM  <br>💨 <strong>Wind:</strong> 5.0 kph | 💧 <strong>Humidity:</strong> 67% | 🌡️ <strong>Feels Like:</strong> 12.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 258.9 <strong>PM10:</strong> 262.6</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 240.3 <strong>PM10:</strong> 244.0</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -75,7 +75,7 @@
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹101.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹100.32 | 📈 H: ₹101.4 | 📉 L: ₹99.3 <br>♦ ETH: ₹136572.5 | 📈 H: ₹142299.8 | 📉 L: ₹131200.1 <br>₿ BTC: ₹4487952.0 | 📈 H: ₹4593058.0 | 📉 L: ₹4314499.0 <br>⚡ BNB: ₹42000.01 | 📈 H: ₹43544.85 | 📉 L: ₹42000.01 <br></p>
+<p align="center">🪙 USDC: ₹101.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹100.45 | 📈 H: ₹101.4 | 📉 L: ₹99.3 <br>♦ ETH: ₹137810.4 | 📈 H: ₹142299.8 | 📉 L: ₹131200.1 <br>₿ BTC: ₹4543998.0 | 📈 H: ₹4593058.0 | 📉 L: ₹4314499.0 <br>⚡ BNB: ₹42000.01 | 📈 H: ₹43544.85 | 📉 L: ₹42000.01 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
