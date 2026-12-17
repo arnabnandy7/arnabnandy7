@@ -49,7 +49,7 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/146.png" alt="Smoke weather icon"/><br/>
   Smoke (ধোঁয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> First Quarter (Rise: 11:39 AM, Set: Does not set today)  <br>🌅 <strong>Sunrise:</strong> 06:10 AM | <strong>Sunset:</strong> 04:55 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 69% | 🌡️ <strong>Feels Like:</strong> 15.2 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> First Quarter (Rise: 11:39 AM, Set: Does not set today)  <br>🌅 <strong>Sunrise:</strong> 06:10 AM | <strong>Sunset:</strong> 04:55 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 69% | 🌡️ <strong>Feels Like:</strong> 15.4 °C</p>
 
 <p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 223.1 <strong>PM10:</strong> 224.9</p>
 
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-18 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 15.3 | 14.4 | 70 | 4.7 | 9 |
-| 2026-12-18 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 14.9 | 13.7 | 70 | 5.8 | 11 |
-| 2026-12-18 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 14.6 | 13.2 | 70 | 6.5 | 14 |
-| 2026-12-18 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 14.3 | 12.8 | 70 | 6.5 | 15 |
-| 2026-12-18 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 15.0 | 13.7 | 67 | 5.8 | 12 |
-| 2026-12-18 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 16.5 | 15.2 | 61 | 5.4 | 7 |
-| 2026-12-18 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.1 | 16.9 | 55 | 5.0 | 6 |
-| 2026-12-18 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.9 | 18.4 | 49 | 6.5 | 4 |
-| 2026-12-18 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 21.5 | 19.8 | 44 | 7.2 | 4 |
-| 2026-12-18 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 22.9 | 20.9 | 39 | 8.3 | 4 |
+| 2026-12-18 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 15.1 | 13.8 | 69 | 6.5 | 11 |
+| 2026-12-18 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 14.7 | 13.1 | 68 | 7.6 | 15 |
+| 2026-12-18 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 14.4 | 12.6 | 67 | 7.6 | 15 |
+| 2026-12-18 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 15.0 | 13.2 | 64 | 7.2 | 11 |
+| 2026-12-18 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 16.4 | 14.7 | 58 | 6.8 | 8 |
+| 2026-12-18 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.1 | 16.3 | 52 | 7.2 | 5 |
+| 2026-12-18 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.8 | 17.9 | 47 | 7.9 | 3 |
+| 2026-12-18 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 21.4 | 19.3 | 43 | 9.0 | 2 |
+| 2026-12-18 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 22.8 | 20.4 | 39 | 10.1 | 2 |
+| 2026-12-18 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.3 | 21.0 | 39 | 10.1 | 3 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹99.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹99.69 | 📈 H: ₹101.4 | 📉 L: ₹99.55 <br>♦ ETH: ₹147931.1 | 📈 H: ₹151000.0 | 📉 L: ₹135071.5 <br>₿ BTC: ₹4638506.0 | 📈 H: ₹4638930.0 | 📉 L: ₹4379233.0 <br>⚡ BNB: ₹44500.0 | 📈 H: ₹44500.0 | 📉 L: ₹42846.07 <br></p>
+<p align="center">🪙 USDC: ₹99.7 | 📈 H: ₹101.7 | 📉 L: ₹99.7 <br>💵 USDT: ₹99.78 | 📈 H: ₹101.4 | 📉 L: ₹99.55 <br>♦ ETH: ₹147931.1 | 📈 H: ₹151000.0 | 📉 L: ₹135071.5 <br>₿ BTC: ₹4571692.0 | 📈 H: ₹4638930.0 | 📉 L: ₹4380410.0 <br>⚡ BNB: ₹44500.0 | 📈 H: ₹44500.0 | 📉 L: ₹42846.07 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
