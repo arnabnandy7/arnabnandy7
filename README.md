@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:04 PM, Set: 02:56 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 7.6 kph | 💧 <strong>Humidity:</strong> 63% | 🌡️ <strong>Feels Like:</strong> 16.0 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:04 PM, Set: 02:56 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 8.6 kph | 💧 <strong>Humidity:</strong> 51% | 🌡️ <strong>Feels Like:</strong> 19.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 127.1 <strong>PM10:</strong> 129.0</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 122.0 <strong>PM10:</strong> 125.7</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-21 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.8 | 19.3 | 52 | 8.6 | 6 |
-| 2026-12-21 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.4 | 20.9 | 46 | 8.6 | 6 |
-| 2026-12-21 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.9 | 21.4 | 44 | 8.3 | 7 |
-| 2026-12-21 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 21.7 | 43 | 8.3 | 8 |
-| 2026-12-21 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.6 | 21.9 | 41 | 8.3 | 9 |
+| 2026-12-21 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.4 | 20.8 | 46 | 9.0 | 5 |
+| 2026-12-21 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.9 | 21.3 | 44 | 8.6 | 6 |
+| 2026-12-21 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 21.7 | 43 | 8.6 | 8 |
+| 2026-12-21 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.5 | 21.9 | 41 | 8.3 | 9 |
 | 2026-12-21 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 22.7 | 21.2 | 46 | 8.3 | 9 |
-| 2026-12-21 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.3 | 20.3 | 51 | 6.8 | 8 |
+| 2026-12-21 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.4 | 20.4 | 52 | 6.8 | 8 |
 | 2026-12-21 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.9 | 19.0 | 57 | 6.5 | 9 |
-| 2026-12-21 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.1 | 18.3 | 59 | 6.1 | 10 |
-| 2026-12-21 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.4 | 17.5 | 62 | 6.1 | 9 |
+| 2026-12-21 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.1 | 18.2 | 59 | 6.5 | 9 |
+| 2026-12-21 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.4 | 17.4 | 62 | 6.5 | 9 |
+| 2026-12-21 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 17.6 | 16.7 | 65 | 6.1 | 9 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹98.89 | 📈 H: ₹100.0 | 📉 L: ₹98.81 <br>💵 USDT: ₹99.15 | 📈 H: ₹99.92 | 📉 L: ₹99.11 <br>♦ ETH: ₹151816.9 | 📈 H: ₹156541.4 | 📉 L: ₹150292.7 <br>₿ BTC: ₹4550000.0 | 📈 H: ₹4734552.0 | 📉 L: ₹4550000.0 <br>⚡ BNB: ₹44043.73 | 📈 H: ₹45650.25 | 📉 L: ₹44043.73 <br></p>
+<p align="center">🪙 USDC: ₹98.89 | 📈 H: ₹100.0 | 📉 L: ₹98.89 <br>💵 USDT: ₹99.67 | 📈 H: ₹99.92 | 📉 L: ₹99.11 <br>♦ ETH: ₹151699.5 | 📈 H: ₹156541.4 | 📉 L: ₹150292.7 <br>₿ BTC: ₹4549690.0 | 📈 H: ₹4734552.0 | 📉 L: ₹4533141.0 <br>⚡ BNB: ₹44192.36 | 📈 H: ₹45650.25 | 📉 L: ₹44043.73 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
