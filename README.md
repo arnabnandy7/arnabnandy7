@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 5.8 kph | 💧 <strong>Humidity:</strong> 46% | 🌡️ <strong>Feels Like:</strong> 22.4 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 4.7 kph | 💧 <strong>Humidity:</strong> 51% | 🌡️ <strong>Feels Like:</strong> 21.5 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 90.8 <strong>PM10:</strong> 94.3</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 117.6 <strong>PM10:</strong> 120.6</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-22 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.4 | 20.1 | 56 | 4.0 | 9 |
 | 2026-12-22 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.7 | 19.3 | 58 | 4.3 | 9 |
 | 2026-12-22 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.0 | 18.6 | 61 | 4.0 | 12 |
 | 2026-12-22 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 18.0 | 63 | 4.0 | 14 |
@@ -71,11 +70,12 @@
 | 2026-12-23 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/122.png) Overcast | 16.9 | 16.4 | 68 | 4.3 | 17 |
 | 2026-12-23 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.5 | 15.9 | 69 | 4.7 | 18 |
 | 2026-12-23 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.2 | 15.5 | 70 | 5.0 | 18 |
+| 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.1 | 15.5 | 71 | 4.7 | 19 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹99.32 | 📈 H: ₹99.63 | 📉 L: ₹98.0 <br>♦ ETH: ₹144509.6 | 📈 H: ₹149999.4 | 📉 L: ₹144000.0 <br>₿ BTC: ₹4463258.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4430000.0 <br>⚡ BNB: ₹43256.35 | 📈 H: ₹44254.74 | 📉 L: ₹42973.81 <br></p>
+<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹98.04 | 📈 H: ₹99.63 | 📉 L: ₹98.0 <br>♦ ETH: ₹146376.2 | 📈 H: ₹149999.4 | 📉 L: ₹144000.0 <br>₿ BTC: ₹4463201.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4430000.0 <br>⚡ BNB: ₹43256.35 | 📈 H: ₹44254.74 | 📉 L: ₹42973.81 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm on a procrastination roll, can't stop now. 🛑❌ 
+  I'm off-duty indefinitely. 🛑❌ 
 </p>
 
 </details>
