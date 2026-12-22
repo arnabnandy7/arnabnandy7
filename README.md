@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-22 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.0 | 18.6 | 61 | 4.0 | 12 |
 | 2026-12-22 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 18.0 | 63 | 4.0 | 14 |
 | 2026-12-22 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 18.0 | 17.6 | 64 | 4.0 | 14 |
 | 2026-12-22 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.6 | 17.1 | 65 | 4.0 | 16 |
@@ -71,11 +70,12 @@
 | 2026-12-23 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.2 | 15.5 | 70 | 5.0 | 18 |
 | 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.1 | 15.5 | 71 | 4.7 | 19 |
 | 2026-12-23 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.7 | 72 | 2.9 | 19 |
+| 2026-12-23 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.8 | 72 | 2.5 | 19 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹97.7 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹144172.3 | 📈 H: ₹149999.4 | 📉 L: ₹144000.0 <br>₿ BTC: ₹4450000.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4430000.0 <br>⚡ BNB: ₹43256.35 | 📈 H: ₹43980.82 | 📉 L: ₹43002.3 <br></p>
+<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹97.53 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹146120.2 | 📈 H: ₹149999.4 | 📉 L: ₹143999.9 <br>₿ BTC: ₹4410361.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4400011.0 <br>⚡ BNB: ₹43964.11 | 📈 H: ₹43980.82 | 📉 L: ₹43002.3 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
