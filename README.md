@@ -44,14 +44,14 @@
 
 <h3 align="center">Today's Weather</h3>
 
-<p align="center">Kolkata, India - 21/12/2026</p>
+<p align="center">Kolkata, India - 22/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
+  <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:04 PM, Set: 02:56 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 7.2 kph | 💧 <strong>Humidity:</strong> 74% | 🌡️ <strong>Feels Like:</strong> 13.3 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:04 PM, Set: 02:56 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 7.2 kph | 💧 <strong>Humidity:</strong> 75% | 🌡️ <strong>Feels Like:</strong> 13.0 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 203.0 <strong>PM10:</strong> 204.9</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 194.6 <strong>PM10:</strong> 196.5</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-22 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 14.0 | 12.7 | 75 | 6.8 | 13 |
-| 2026-12-22 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 14.7 | 13.4 | 73 | 6.8 | 11 |
 | 2026-12-22 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 16.1 | 15.0 | 69 | 6.5 | 12 |
 | 2026-12-22 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 17.6 | 16.6 | 64 | 6.5 | 12 |
 | 2026-12-22 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.2 | 18.1 | 58 | 7.2 | 11 |
@@ -71,11 +69,13 @@
 | 2026-12-22 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/119.png) Cloudy | 23.1 | 21.8 | 45 | 7.2 | 7 |
 | 2026-12-22 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.6 | 22.3 | 43 | 7.2 | 5 |
 | 2026-12-22 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.9 | 22.7 | 41 | 6.8 | 2 |
+| 2026-12-22 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.2 | 22.3 | 45 | 5.8 | 4 |
+| 2026-12-22 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.9 | 21.4 | 51 | 4.3 | 5 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹98.91 | 📈 H: ₹98.91 | 📉 L: ₹98.89 <br>💵 USDT: ₹98.1 | 📈 H: ₹99.91 | 📉 L: ₹98.0 <br>♦ ETH: ₹147702.2 | 📈 H: ₹154946.8 | 📉 L: ₹145083.7 <br>₿ BTC: ₹4497442.0 | 📈 H: ₹4689670.0 | 📉 L: ₹4430000.0 <br>⚡ BNB: ₹43100.02 | 📈 H: ₹45288.23 | 📉 L: ₹42973.81 <br></p>
+<p align="center">🪙 USDC: ₹98.91 | 📈 H: ₹98.91 | 📉 L: ₹98.89 <br>💵 USDT: ₹98.11 | 📈 H: ₹99.9 | 📉 L: ₹98.0 <br>♦ ETH: ₹147702.2 | 📈 H: ₹154946.8 | 📉 L: ₹145083.7 <br>₿ BTC: ₹4449999.0 | 📈 H: ₹4640094.0 | 📉 L: ₹4430000.0 <br>⚡ BNB: ₹43100.02 | 📈 H: ₹45288.23 | 📉 L: ₹42973.81 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I rolled the dice and it came up 'no'. 🛑❌ 
+  I can't come out; I've recently taken up hermit life. 🛑❌ 
 </p>
 
 </details>
