@@ -49,7 +49,7 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/155.png" alt="Severe smog weather icon"/><br/>
   Severe smog (তীব্র ধোঁয়াশা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 5.4 kph | 💧 <strong>Humidity:</strong> 70% | 🌡️ <strong>Feels Like:</strong> 15.8 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 5.0 kph | 💧 <strong>Humidity:</strong> 70% | 🌡️ <strong>Feels Like:</strong> 15.8 °C</p>
 
 <p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 293.4 <strong>PM10:</strong> 297.1</p>
 
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-23 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.3 | 15.5 | 71 | 5.4 | 19 |
-| 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.4 | 72 | 5.0 | 19 |
-| 2026-12-23 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.8 | 15.4 | 73 | 4.0 | 19 |
-| 2026-12-23 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.8 | 15.3 | 73 | 4.0 | 20 |
-| 2026-12-23 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/155.png) Severe smog | 16.5 | 16.1 | 71 | 4.0 | 19 |
-| 2026-12-23 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 17.8 | 17.6 | 68 | 3.6 | 17 |
-| 2026-12-23 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 19.2 | 19.3 | 63 | 3.2 | 15 |
-| 2026-12-23 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.8 | 20.7 | 57 | 4.0 | 13 |
-| 2026-12-23 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 22.2 | 21.9 | 52 | 4.7 | 12 |
-| 2026-12-23 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 23.6 | 23.0 | 46 | 5.0 | 10 |
+| 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.2 | 15.6 | 71 | 5.0 | 19 |
+| 2026-12-23 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.9 | 15.3 | 72 | 4.7 | 19 |
+| 2026-12-23 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.8 | 15.1 | 73 | 5.0 | 20 |
+| 2026-12-23 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/155.png) Severe smog | 16.4 | 16.1 | 72 | 3.6 | 19 |
+| 2026-12-23 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 17.7 | 17.5 | 68 | 3.6 | 17 |
+| 2026-12-23 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 19.1 | 19.1 | 64 | 3.6 | 15 |
+| 2026-12-23 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.6 | 20.5 | 58 | 4.0 | 13 |
+| 2026-12-23 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 22.2 | 22.0 | 52 | 4.3 | 12 |
+| 2026-12-23 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 23.8 | 23.3 | 46 | 5.0 | 11 |
+| 2026-12-23 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 24.3 | 23.7 | 45 | 5.4 | 10 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹97.46 | 📈 H: ₹98.9 | 📉 L: ₹97.46 <br>💵 USDT: ₹98.05 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹145000.0 | 📈 H: ₹149999.4 | 📉 L: ₹143999.8 <br>₿ BTC: ₹4498968.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4400011.0 <br>⚡ BNB: ₹43117.97 | 📈 H: ₹43980.82 | 📉 L: ₹43100.01 <br></p>
+<p align="center">🪙 USDC: ₹97.46 | 📈 H: ₹98.9 | 📉 L: ₹97.46 <br>💵 USDT: ₹98.05 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹148618.6 | 📈 H: ₹149999.4 | 📉 L: ₹143999.8 <br>₿ BTC: ₹4620827.0 | 📈 H: ₹4620827.0 | 📉 L: ₹4400011.0 <br>⚡ BNB: ₹43964.13 | 📈 H: ₹43980.82 | 📉 L: ₹43100.01 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm attending a meeting of the Anti-Social Social Club (I'm the only member). 🛑❌ 
+  If I take on one more thing, I'll officially become a cautionary tale. 🛑❌ 
 </p>
 
 </details>
