@@ -46,12 +46,12 @@
 
 <p align="center">Kolkata, India - 22/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/night/146.png" alt="Smoke weather icon"/><br/>
-  Smoke (ধোঁয়া)
+  <img src="https://cdn.weatherapi.com/weather/64x64/night/155.png" alt="Severe smog weather icon"/><br/>
+  Severe smog (তীব্র ধোঁয়াশা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 4.3 kph | 💧 <strong>Humidity:</strong> 58% | 🌡️ <strong>Feels Like:</strong> 19.3 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 02:54 PM, Set: 03:59 AM)  <br>🌅 <strong>Sunrise:</strong> 06:12 AM | <strong>Sunset:</strong> 04:57 PM  <br>💨 <strong>Wind:</strong> 4.3 kph | 💧 <strong>Humidity:</strong> 62% | 🌡️ <strong>Feels Like:</strong> 18.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 179.7 <strong>PM10:</strong> 182.5</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 210.5 <strong>PM10:</strong> 213.7</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-22 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 18.0 | 63 | 4.0 | 14 |
-| 2026-12-22 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 18.0 | 17.6 | 64 | 4.0 | 14 |
-| 2026-12-22 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.6 | 17.1 | 65 | 4.0 | 16 |
-| 2026-12-22 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.2 | 16.7 | 67 | 4.3 | 17 |
-| 2026-12-23 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/122.png) Overcast | 16.9 | 16.4 | 68 | 4.3 | 17 |
-| 2026-12-23 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.5 | 15.9 | 69 | 4.7 | 18 |
-| 2026-12-23 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.2 | 15.5 | 70 | 5.0 | 18 |
-| 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.1 | 15.5 | 71 | 4.7 | 19 |
-| 2026-12-23 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.7 | 72 | 2.9 | 19 |
-| 2026-12-23 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.8 | 72 | 2.5 | 19 |
+| 2026-12-22 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.9 | 17.5 | 65 | 4.0 | 15 |
+| 2026-12-22 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.5 | 17.0 | 66 | 4.3 | 16 |
+| 2026-12-22 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 17.1 | 16.5 | 67 | 5.0 | 17 |
+| 2026-12-23 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/122.png) Overcast | 16.8 | 16.2 | 68 | 5.0 | 18 |
+| 2026-12-23 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.5 | 15.8 | 70 | 5.4 | 18 |
+| 2026-12-23 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.3 | 15.5 | 71 | 5.4 | 19 |
+| 2026-12-23 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.0 | 15.4 | 72 | 5.0 | 19 |
+| 2026-12-23 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.8 | 15.4 | 73 | 4.0 | 19 |
+| 2026-12-23 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.8 | 15.3 | 73 | 4.0 | 20 |
+| 2026-12-23 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/155.png) Severe smog | 16.5 | 16.1 | 71 | 4.0 | 19 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹97.53 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹146120.2 | 📈 H: ₹149999.4 | 📉 L: ₹143999.9 <br>₿ BTC: ₹4410361.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4400011.0 <br>⚡ BNB: ₹43964.11 | 📈 H: ₹43980.82 | 📉 L: ₹43002.3 <br></p>
+<p align="center">🪙 USDC: ₹98.9 | 📈 H: ₹98.9 | 📉 L: ₹98.9 <br>💵 USDT: ₹98.2 | 📈 H: ₹99.63 | 📉 L: ₹97.5 <br>♦ ETH: ₹146120.2 | 📈 H: ₹149999.4 | 📉 L: ₹143999.9 <br>₿ BTC: ₹4444400.0 | 📈 H: ₹4565865.0 | 📉 L: ₹4400011.0 <br>⚡ BNB: ₹43964.11 | 📈 H: ₹43980.82 | 📉 L: ₹43002.3 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm off-duty indefinitely. 🛑❌ 
+  I'll be in the middle of my power nap (which might last all day). 🛑❌ 
 </p>
 
 </details>
