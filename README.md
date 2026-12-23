@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/155.png" alt="Severe smog weather icon"/><br/>
   Severe smog (তীব্র ধোঁয়াশা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 03:53 PM, Set: 05:04 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 73% | 🌡️ <strong>Feels Like:</strong> 17.3 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waxing Gibbous (Rise: 03:53 PM, Set: 05:04 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 4.0 kph | 💧 <strong>Humidity:</strong> 74% | 🌡️ <strong>Feels Like:</strong> 16.5 °C</p>
 
-<p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 312.9 <strong>PM10:</strong> 317.6</p>
+<p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 315.7 <strong>PM10:</strong> 319.4</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-24 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.2 | 16.1 | 76 | 3.6 | 15 |
 | 2026-12-24 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.9 | 15.7 | 77 | 4.3 | 18 |
 | 2026-12-24 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 15.5 | 15.2 | 78 | 4.7 | 21 |
 | 2026-12-24 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/155.png) Severe smog | 16.4 | 16.2 | 76 | 4.7 | 20 |
@@ -71,11 +70,12 @@
 | 2026-12-24 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 22.8 | 52 | 7.2 | 11 |
 | 2026-12-24 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 24.8 | 24.1 | 46 | 7.6 | 9 |
 | 2026-12-24 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.3 | 24.7 | 44 | 7.9 | 9 |
+| 2026-12-24 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.6 | 25.1 | 43 | 8.6 | 9 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹97.1 | 📈 H: ₹98.89 | 📉 L: ₹97.0 <br>💵 USDT: ₹97.9 | 📈 H: ₹98.86 | 📉 L: ₹97.2 <br>♦ ETH: ₹147469.0 | 📈 H: ₹153299.8 | 📉 L: ₹144999.5 <br>₿ BTC: ₹4638428.0 | 📈 H: ₹4810100.0 | 📉 L: ₹4541142.0 <br>⚡ BNB: ₹44115.15 | 📈 H: ₹45650.36 | 📉 L: ₹43964.13 <br></p>
+<p align="center">🪙 USDC: ₹97.1 | 📈 H: ₹98.89 | 📉 L: ₹97.0 <br>💵 USDT: ₹98.0 | 📈 H: ₹98.86 | 📉 L: ₹97.2 <br>♦ ETH: ₹150277.4 | 📈 H: ₹153299.8 | 📉 L: ₹145999.0 <br>₿ BTC: ₹4638428.0 | 📈 H: ₹4810100.0 | 📉 L: ₹4541142.0 <br>⚡ BNB: ₹44115.15 | 📈 H: ₹45650.36 | 📉 L: ₹43964.13 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
