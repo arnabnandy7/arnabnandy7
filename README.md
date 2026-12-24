@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/125.png" alt="Haze weather icon"/><br/>
   Haze (ধোঁয়াশা)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Full Moon (Rise: 04:58 PM, Set: 06:08 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 6.1 kph | 💧 <strong>Humidity:</strong> 70% | 🌡️ <strong>Feels Like:</strong> 16.5 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Full Moon (Rise: 04:58 PM, Set: 06:08 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 6.5 kph | 💧 <strong>Humidity:</strong> 71% | 🌡️ <strong>Feels Like:</strong> 15.9 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 209.5 <strong>PM10:</strong> 214.2</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 204.4 <strong>PM10:</strong> 209.1</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-25 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 16.2 | 15.3 | 72 | 6.8 | 7 |
 | 2026-12-25 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 15.9 | 14.9 | 73 | 6.8 | 7 |
 | 2026-12-25 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/125.png) Haze | 15.5 | 14.4 | 73 | 7.2 | 7 |
 | 2026-12-25 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/125.png) Haze | 16.3 | 15.4 | 71 | 6.5 | 6 |
@@ -71,6 +70,7 @@
 | 2026-12-25 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.5 | 22.8 | 50 | 7.9 | 4 |
 | 2026-12-25 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 25.1 | 24.1 | 44 | 8.6 | 3 |
 | 2026-12-25 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 25.6 | 25.1 | 43 | 8.3 | 5 |
+| 2026-12-25 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 26.1 | 25.8 | 42 | 8.3 | 5 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
