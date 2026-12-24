@@ -46,12 +46,12 @@
 
 <p align="center">Kolkata, India - 24/12/2026</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/day/146.png" alt="Smoke weather icon"/><br/>
-  Smoke (ধোঁয়া)
+  <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
+  Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Full Moon (Rise: 04:58 PM, Set: 06:08 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 4.7 kph | 💧 <strong>Humidity:</strong> 76% | 🌡️ <strong>Feels Like:</strong> 16.2 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Full Moon (Rise: 04:59 PM, Set: 06:08 AM)  <br>🌅 <strong>Sunrise:</strong> 06:13 AM | <strong>Sunset:</strong> 04:58 PM  <br>💨 <strong>Wind:</strong> 4.3 kph | 💧 <strong>Humidity:</strong> 71% | 🌡️ <strong>Feels Like:</strong> 18.0 °C</p>
 
-<p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 296.2 <strong>PM10:</strong> 299.0</p>
+<p align="center"><strong>AQI:</strong> Hazardous <strong>PM2.5:</strong> 299.0 <strong>PM10:</strong> 301.7</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-24 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 19.7 | 19.7 | 65 | 5.0 | 15 |
-| 2026-12-24 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.6 | 21.5 | 58 | 5.8 | 13 |
+| 2026-12-24 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.6 | 21.4 | 58 | 5.8 | 13 |
 | 2026-12-24 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 22.8 | 52 | 7.2 | 11 |
-| 2026-12-24 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 24.8 | 24.1 | 46 | 7.6 | 9 |
-| 2026-12-24 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.3 | 24.7 | 44 | 7.9 | 9 |
+| 2026-12-24 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 24.8 | 24.1 | 46 | 7.6 | 10 |
+| 2026-12-24 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.3 | 24.6 | 44 | 7.9 | 9 |
 | 2026-12-24 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.6 | 25.1 | 43 | 8.6 | 9 |
 | 2026-12-24 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/122.png) Overcast | 25.8 | 25.3 | 42 | 9.0 | 9 |
 | 2026-12-24 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 24.8 | 24.0 | 47 | 8.6 | 10 |
-| 2026-12-24 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 23.0 | 54 | 7.2 | 12 |
+| 2026-12-24 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.3 | 23.0 | 54 | 6.8 | 12 |
 | 2026-12-24 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.8 | 21.7 | 59 | 6.1 | 14 |
+| 2026-12-24 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.2 | 21.4 | 61 | 4.7 | 14 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹97.42 | 📈 H: ₹97.42 | 📉 L: ₹97.0 <br>💵 USDT: ₹97.98 | 📈 H: ₹98.86 | 📉 L: ₹97.2 <br>♦ ETH: ₹150274.2 | 📈 H: ₹151065.9 | 📉 L: ₹145999.0 <br>₿ BTC: ₹4592193.0 | 📈 H: ₹4685210.0 | 📉 L: ₹4541142.0 <br>⚡ BNB: ₹44115.15 | 📈 H: ₹45650.36 | 📉 L: ₹43964.13 <br></p>
+<p align="center">🪙 USDC: ₹97.42 | 📈 H: ₹97.42 | 📉 L: ₹97.0 <br>💵 USDT: ₹97.57 | 📈 H: ₹98.86 | 📉 L: ₹97.2 <br>♦ ETH: ₹150274.2 | 📈 H: ₹151065.9 | 📉 L: ₹145999.0 <br>₿ BTC: ₹4618262.0 | 📈 H: ₹4650740.0 | 📉 L: ₹4550000.0 <br>⚡ BNB: ₹44115.15 | 📈 H: ₹45650.36 | 📉 L: ₹43964.13 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm practicing social distancing... from everyone. 🛑❌ 
+  That date conflicts with my extended celebration of Chillmas. 🛑❌ 
 </p>
 
 </details>
