@@ -6,6 +6,8 @@ This quest log is refreshed automatically by the profile README workflow.
 
 | Repository | Contribution | Merged |
 | :---: | :---: | :---: |
+| <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | [#2390 - Fix(core): avoid BeanPostProcessor warning during embedding tracking initialization](https://github.com/embabel/embabel-agent/pull/2390) | 2026-12-26 |
+| <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | [#1861 - Fix: preserve native thinking and separate inference turns during streaming tool execution](https://github.com/embabel/embabel-agent/pull/1861) | 2026-12-26 |
 | <img src="https://github.com/reactor.png?size=24" width="24" height="24" alt="reactor avatar"> [reactor/reactor-core](https://github.com/reactor/reactor-core) | [#4436 - docs: update Reactive Streams references to 1.0.4](https://github.com/reactor/reactor-core/pull/4436) | 2026-12-18 |
 | <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | [#2073 - Feature(file-tools): add per-instance file tool stats](https://github.com/embabel/embabel-agent/pull/2073) | 2026-12-18 |
 | <img src="https://github.com/embabel.png?size=24" width="24" height="24" alt="embabel avatar"> [embabel/embabel-agent](https://github.com/embabel/embabel-agent) | [#2277 - Fix action pruning to preserve alternative paths](https://github.com/embabel/embabel-agent/pull/2277) | 2026-12-18 |
