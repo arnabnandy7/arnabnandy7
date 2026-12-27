@@ -49,7 +49,7 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 08:23 PM, Set: 08:51 AM)  <br>🌅 <strong>Sunrise:</strong> 06:14 AM | <strong>Sunset:</strong> 05:00 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 75% | 🌡️ <strong>Feels Like:</strong> 20.4 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 08:23 PM, Set: 08:51 AM)  <br>🌅 <strong>Sunrise:</strong> 06:14 AM | <strong>Sunset:</strong> 05:00 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 75% | 🌡️ <strong>Feels Like:</strong> 20.5 °C</p>
 
 <p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 155.5 <strong>PM10:</strong> 157.4</p>
 
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-28 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.2 | 20.0 | 76 | 3.6 | 21 |
-| 2026-12-28 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.9 | 19.9 | 77 | 2.9 | 21 |
-| 2026-12-28 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.7 | 19.8 | 77 | 2.2 | 20 |
-| 2026-12-28 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.5 | 19.5 | 78 | 2.5 | 20 |
-| 2026-12-28 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.1 | 20.2 | 77 | 2.2 | 19 |
-| 2026-12-28 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.4 | 21.9 | 73 | 1.8 | 17 |
-| 2026-12-28 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.9 | 23.5 | 69 | 1.8 | 14 |
-| 2026-12-28 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.6 | 25.5 | 63 | 0.4 | 13 |
-| 2026-12-28 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.1 | 27.0 | 57 | 0.4 | 12 |
-| 2026-12-28 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 26.5 | 27.2 | 51 | 3.6 | 11 |
+| 2026-12-28 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.0 | 20.0 | 77 | 2.9 | 21 |
+| 2026-12-28 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.8 | 19.8 | 77 | 2.5 | 20 |
+| 2026-12-28 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 18.6 | 19.5 | 78 | 2.9 | 19 |
+| 2026-12-28 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.2 | 20.1 | 77 | 3.2 | 19 |
+| 2026-12-28 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.4 | 21.6 | 74 | 2.9 | 17 |
+| 2026-12-28 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.7 | 23.2 | 69 | 2.5 | 15 |
+| 2026-12-28 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.5 | 25.1 | 63 | 1.8 | 13 |
+| 2026-12-28 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.1 | 26.4 | 56 | 2.9 | 12 |
+| 2026-12-28 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 26.5 | 27.1 | 50 | 4.0 | 11 |
+| 2026-12-28 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/119.png) Cloudy | 27.1 | 27.4 | 49 | 4.3 | 7 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.76 | 📈 H: ₹96.78 | 📉 L: ₹96.67 <br>💵 USDT: ₹97.3 | 📈 H: ₹97.95 | 📉 L: ₹97.1 <br>♦ ETH: ₹155275.9 | 📈 H: ₹156000.0 | 📉 L: ₹152325.6 <br>₿ BTC: ₹4859978.0 | 📈 H: ₹4940845.0 | 📉 L: ₹4800000.0 <br>⚡ BNB: ₹45581.23 | 📈 H: ₹45984.51 | 📉 L: ₹45080.41 <br></p>
+<p align="center">🪙 USDC: ₹96.76 | 📈 H: ₹96.78 | 📉 L: ₹96.67 <br>💵 USDT: ₹97.3 | 📈 H: ₹97.95 | 📉 L: ₹97.1 <br>♦ ETH: ₹155300.0 | 📈 H: ₹156000.0 | 📉 L: ₹152325.6 <br>₿ BTC: ₹4859978.0 | 📈 H: ₹4940845.0 | 📉 L: ₹4800000.0 <br>⚡ BNB: ₹45581.23 | 📈 H: ₹45984.51 | 📉 L: ₹45080.41 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
