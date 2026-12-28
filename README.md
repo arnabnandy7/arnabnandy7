@@ -51,7 +51,7 @@
 </p>
 <p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 09:26 PM, Set: 09:33 AM)  <br>🌅 <strong>Sunrise:</strong> 06:15 AM | <strong>Sunset:</strong> 05:00 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 63% | 🌡️ <strong>Feels Like:</strong> 25.1 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 156.0 <strong>PM10:</strong> 158.8</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 184.4 <strong>PM10:</strong> 187.2</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-28 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 23.0 | 24.6 | 65 | 2.2 | 13 |
-| 2026-12-28 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 22.4 | 24.0 | 67 | 1.8 | 16 |
-| 2026-12-28 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 21.6 | 23.0 | 70 | 2.9 | 15 |
-| 2026-12-28 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 21.0 | 22.2 | 72 | 4.0 | 11 |
-| 2026-12-28 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 20.5 | 21.5 | 74 | 4.7 | 14 |
-| 2026-12-29 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/116.png) Partly Cloudy | 20.1 | 21.3 | 76 | 3.6 | 12 |
-| 2026-12-29 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.6 | 20.9 | 78 | 2.9 | 11 |
-| 2026-12-29 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.2 | 20.7 | 79 | 1.4 | 9 |
-| 2026-12-29 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.8 | 20.3 | 81 | 1.4 | 11 |
-| 2026-12-29 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.6 | 19.7 | 81 | 3.2 | 12 |
+| 2026-12-28 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 22.3 | 23.9 | 67 | 1.8 | 16 |
+| 2026-12-28 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 21.5 | 22.9 | 70 | 2.9 | 16 |
+| 2026-12-28 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 20.9 | 22.1 | 73 | 4.0 | 12 |
+| 2026-12-28 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 20.3 | 21.4 | 75 | 4.7 | 15 |
+| 2026-12-29 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/116.png) Partly Cloudy | 20.0 | 21.2 | 77 | 3.6 | 13 |
+| 2026-12-29 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.5 | 20.8 | 78 | 2.9 | 12 |
+| 2026-12-29 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.1 | 20.7 | 80 | 1.4 | 9 |
+| 2026-12-29 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.7 | 20.3 | 81 | 1.4 | 11 |
+| 2026-12-29 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.5 | 19.6 | 82 | 3.2 | 13 |
+| 2026-12-29 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.3 | 19.1 | 82 | 4.3 | 15 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹96.78 | 📉 L: ₹96.76 <br>💵 USDT: ₹97.09 | 📈 H: ₹97.49 | 📉 L: ₹96.52 <br>♦ ETH: ₹149113.1 | 📈 H: ₹156000.0 | 📉 L: ₹148386.3 <br>₿ BTC: ₹4686067.0 | 📈 H: ₹4940845.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹45163.23 | 📈 H: ₹45984.51 | 📉 L: ₹44000.0 <br></p>
+<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹96.78 | 📉 L: ₹96.76 <br>💵 USDT: ₹97.01 | 📈 H: ₹97.47 | 📉 L: ₹96.52 <br>♦ ETH: ₹150967.7 | 📈 H: ₹156000.0 | 📉 L: ₹148386.3 <br>₿ BTC: ₹4711672.0 | 📈 H: ₹4940845.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹44354.08 | 📈 H: ₹45984.51 | 📉 L: ₹44000.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
