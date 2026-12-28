@@ -49,7 +49,7 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/146.png" alt="Smoke weather icon"/><br/>
   Smoke (ধোঁয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 09:26 PM, Set: 09:33 AM)  <br>🌅 <strong>Sunrise:</strong> 06:15 AM | <strong>Sunset:</strong> 05:00 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 78% | 🌡️ <strong>Feels Like:</strong> 21.3 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 09:26 PM, Set: 09:33 AM)  <br>🌅 <strong>Sunrise:</strong> 06:15 AM | <strong>Sunset:</strong> 05:00 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 79% | 🌡️ <strong>Feels Like:</strong> 21.2 °C</p>
 
 <p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 198.8 <strong>PM10:</strong> 200.2</p>
 
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-29 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 19.3 | 21.0 | 80 | 0.7 | 10 |
-| 2026-12-29 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.8 | 20.4 | 81 | 1.1 | 11 |
-| 2026-12-29 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.4 | 19.8 | 82 | 1.8 | 14 |
-| 2026-12-29 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.1 | 19.3 | 83 | 2.5 | 16 |
-| 2026-12-29 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 18.7 | 19.9 | 82 | 3.2 | 16 |
-| 2026-12-29 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.1 | 21.5 | 78 | 3.6 | 14 |
-| 2026-12-29 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 21.6 | 22.9 | 74 | 5.4 | 12 |
-| 2026-12-29 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.5 | 24.6 | 67 | 6.5 | 7 |
-| 2026-12-29 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.2 | 26.4 | 60 | 6.1 | 5 |
-| 2026-12-29 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 26.9 | 27.5 | 54 | 6.1 | 2 |
+| 2026-12-29 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.9 | 20.6 | 82 | 1.1 | 12 |
+| 2026-12-29 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.5 | 20.1 | 83 | 1.4 | 13 |
+| 2026-12-29 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 18.2 | 19.4 | 83 | 2.9 | 13 |
+| 2026-12-29 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 18.8 | 20.0 | 82 | 3.6 | 13 |
+| 2026-12-29 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 20.3 | 21.5 | 78 | 4.7 | 11 |
+| 2026-12-29 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/146.png) Smoke | 21.8 | 23.0 | 74 | 6.1 | 10 |
+| 2026-12-29 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 23.6 | 24.7 | 67 | 6.8 | 7 |
+| 2026-12-29 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 25.2 | 26.3 | 61 | 7.2 | 4 |
+| 2026-12-29 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 26.8 | 27.5 | 55 | 7.6 | 2 |
+| 2026-12-29 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.4 | 28.0 | 52 | 7.6 | 2 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹96.78 | 📉 L: ₹96.76 <br>💵 USDT: ₹97.5 | 📈 H: ₹97.5 | 📉 L: ₹96.52 <br>♦ ETH: ₹150967.7 | 📈 H: ₹155300.0 | 📉 L: ₹148386.3 <br>₿ BTC: ₹4709998.0 | 📈 H: ₹4903255.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹44470.67 | 📈 H: ₹45581.23 | 📉 L: ₹44000.0 <br></p>
+<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹96.78 | 📉 L: ₹96.76 <br>💵 USDT: ₹97.5 | 📈 H: ₹97.5 | 📉 L: ₹96.52 <br>♦ ETH: ₹151410.4 | 📈 H: ₹154000.0 | 📉 L: ₹148386.3 <br>₿ BTC: ₹4736959.0 | 📈 H: ₹4903255.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹44470.67 | 📈 H: ₹45581.23 | 📉 L: ₹44000.0 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm on call as the family couch potato. 🛑❌ 
+  I would come, but I'm trying this new thing where I just don't. 🛑❌ 
 </p>
 
 </details>
