@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 10:27 PM, Set: 10:11 AM)  <br>🌅 <strong>Sunrise:</strong> 06:15 AM | <strong>Sunset:</strong> 05:01 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 50% | 🌡️ <strong>Feels Like:</strong> 28.2 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Gibbous (Rise: 10:27 PM, Set: 10:11 AM)  <br>🌅 <strong>Sunrise:</strong> 06:15 AM | <strong>Sunset:</strong> 05:01 PM  <br>💨 <strong>Wind:</strong> 3.6 kph | 💧 <strong>Humidity:</strong> 55% | 🌡️ <strong>Feels Like:</strong> 27.6 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 109.7 <strong>PM10:</strong> 112.0</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 119.7 <strong>PM10:</strong> 121.5</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,21 +61,21 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-29 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 25.4 | 26.8 | 59 | 4.0 | 4 |
 | 2026-12-29 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 24.5 | 26.0 | 62 | 4.7 | 5 |
-| 2026-12-29 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.8 | 25.3 | 65 | 4.3 | 6 |
-| 2026-12-29 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.2 | 24.7 | 68 | 4.3 | 7 |
-| 2026-12-29 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.7 | 24.5 | 69 | 2.9 | 6 |
-| 2026-12-29 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.3 | 24.3 | 71 | 1.4 | 6 |
-| 2026-12-29 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.9 | 23.9 | 72 | 1.1 | 6 |
-| 2026-12-30 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 21.5 | 23.6 | 73 | 0.4 | 7 |
-| 2026-12-30 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.1 | 22.8 | 74 | 2.2 | 7 |
+| 2026-12-29 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.8 | 25.2 | 65 | 4.7 | 6 |
+| 2026-12-29 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.1 | 24.7 | 68 | 4.3 | 7 |
+| 2026-12-29 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.6 | 24.4 | 69 | 2.9 | 6 |
+| 2026-12-29 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.2 | 24.1 | 71 | 1.8 | 6 |
+| 2026-12-29 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.8 | 23.8 | 72 | 1.1 | 6 |
+| 2026-12-30 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 21.4 | 23.4 | 73 | 0.7 | 7 |
+| 2026-12-30 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.0 | 22.7 | 74 | 2.2 | 7 |
 | 2026-12-30 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.6 | 22.0 | 76 | 3.6 | 8 |
+| 2026-12-30 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.2 | 21.4 | 77 | 4.3 | 8 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹98.84 | 📉 L: ₹96.77 <br>💵 USDT: ₹97.06 | 📈 H: ₹97.5 | 📉 L: ₹96.6 <br>♦ ETH: ₹152590.7 | 📈 H: ₹155243.0 | 📉 L: ₹148900.0 <br>₿ BTC: ₹4734450.0 | 📈 H: ₹4799990.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹44786.62 | 📈 H: ₹45863.91 | 📉 L: ₹44105.29 <br></p>
+<p align="center">🪙 USDC: ₹96.77 | 📈 H: ₹98.84 | 📉 L: ₹96.77 <br>💵 USDT: ₹97.06 | 📈 H: ₹97.5 | 📉 L: ₹96.67 <br>♦ ETH: ₹152395.7 | 📈 H: ₹155243.0 | 📉 L: ₹149056.9 <br>₿ BTC: ₹4734136.0 | 📈 H: ₹4799990.0 | 📉 L: ₹4675416.0 <br>⚡ BNB: ₹44531.36 | 📈 H: ₹45863.91 | 📉 L: ₹44354.08 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm in the No Witness Protection Program (I say no and then hide). 🛑❌ 
+  The fortune cookie said 'No' just last night. 🛑❌ 
 </p>
 
 </details>
