@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2026-12-30 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 27.3 | 27.8 | 51 | 8.6 | 3 |
-| 2026-12-30 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 27.8 | 28.2 | 50 | 9.0 | 3 |
 | 2026-12-30 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 28.2 | 28.5 | 48 | 9.4 | 2 |
 | 2026-12-30 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 28.4 | 28.6 | 47 | 9.7 | 2 |
 | 2026-12-30 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 27.5 | 28.0 | 50 | 9.4 | 2 |
@@ -71,11 +69,13 @@
 | 2026-12-30 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 23.6 | 24.2 | 63 | 7.2 | 4 |
 | 2026-12-30 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.8 | 23.3 | 65 | 7.6 | 4 |
 | 2026-12-30 20:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 22.0 | 22.4 | 67 | 7.2 | 5 |
+| 2026-12-30 21:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 21.4 | 21.8 | 69 | 6.8 | 5 |
+| 2026-12-30 22:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/146.png) Smoke | 20.8 | 21.3 | 70 | 6.1 | 6 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.8 | 📈 H: ₹98.84 | 📉 L: ₹96.76 <br>💵 USDT: ₹97.22 | 📈 H: ₹97.47 | 📉 L: ₹96.06 <br>♦ ETH: ₹152594.3 | 📈 H: ₹155138.7 | 📉 L: ₹148000.3 <br>₿ BTC: ₹4734494.0 | 📈 H: ₹4799990.0 | 📉 L: ₹4650003.0 <br>⚡ BNB: ₹44299.94 | 📈 H: ₹45863.91 | 📉 L: ₹44164.41 <br></p>
+<p align="center">🪙 USDC: ₹96.8 | 📈 H: ₹96.8 | 📉 L: ₹96.76 <br>💵 USDT: ₹96.67 | 📈 H: ₹97.5 | 📉 L: ₹96.06 <br>♦ ETH: ₹152205.5 | 📈 H: ₹154999.3 | 📉 L: ₹148000.3 <br>₿ BTC: ₹4717000.0 | 📈 H: ₹4799990.0 | 📉 L: ₹4650003.0 <br>⚡ BNB: ₹44602.59 | 📈 H: ₹45377.78 | 📉 L: ₹44164.41 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  Emergency! I just ran out of chocolate, and that's all I can handle right now. 🛑❌ 
+  I'm trying to remain mysterious and saying yes would make me too accessible. 🛑❌ 
 </p>
 
 </details>
