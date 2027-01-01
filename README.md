@@ -5,7 +5,7 @@
 <p align="center">
   🌱 Exploring the ever-evolving world of cloud technologies ☁️<br/>
   👯 Open to new creative collaborations and exciting projects<br/>
-  🎯 2026 Mission: Ignite more stars in the Open Source galaxy<br/>
+  🎯 2027 Mission: Ignite more stars in the Open Source galaxy<br/>
   ⚡ Fun fact: I thrive in the adrenaline rush of online coding contests<br/>
   💬 Got questions? Let's chat <a href="https://gist.github.com/arnabnandy7/152ac4cc7d16816c60f90db165b28568">here</a><br/>
 </p>
@@ -44,14 +44,14 @@
 
 <h3 align="center">Today's Weather</h3>
 
-<p align="center">Kolkata, India - 31/12/2026</p>
+<p align="center">Kolkata, India - 01/01/2027</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
+  <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Last Quarter (Rise: Does not rise today, Set: 11:23 AM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:02 PM  <br>💨 <strong>Wind:</strong> 7.6 kph | 💧 <strong>Humidity:</strong> 67% | 🌡️ <strong>Feels Like:</strong> 14.8 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Last Quarter (Rise: Does not rise today, Set: 11:23 AM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:02 PM  <br>💨 <strong>Wind:</strong> 7.6 kph | 💧 <strong>Humidity:</strong> 65% | 🌡️ <strong>Feels Like:</strong> 14.2 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 157.9 <strong>PM10:</strong> 159.7</p>
+<p align="center"><strong>AQI:</strong> Unhealthy <strong>PM2.5:</strong> 149.5 <strong>PM10:</strong> 151.3</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,8 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2027-01-01 05:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 15.3 | 13.5 | 64 | 7.9 | 6 |
-| 2027-01-01 06:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 15.6 | 13.5 | 60 | 8.3 | 4 |
 | 2027-01-01 07:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 16.7 | 14.5 | 55 | 8.3 | 3 |
 | 2027-01-01 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.2 | 15.6 | 48 | 9.7 | 4 |
 | 2027-01-01 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 19.9 | 16.8 | 43 | 11.9 | 2 |
@@ -71,11 +69,13 @@
 | 2027-01-01 12:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.4 | 20.1 | 34 | 13.0 | 4 |
 | 2027-01-01 13:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.7 | 20.5 | 34 | 13.0 | 3 |
 | 2027-01-01 14:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 24.0 | 20.8 | 34 | 12.6 | 3 |
+| 2027-01-01 15:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/116.png) Partly Cloudy | 23.2 | 20.8 | 38 | 10.1 | 3 |
+| 2027-01-01 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.9 | 20.6 | 44 | 5.8 | 2 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.93 | 📈 H: ₹96.93 | 📉 L: ₹96.42 <br>💵 USDT: ₹97.71 | 📈 H: ₹98.8 | 📉 L: ₹96.35 <br>♦ ETH: ₹157025.1 | 📈 H: ₹161923.8 | 📉 L: ₹153887.4 <br>₿ BTC: ₹4830738.0 | 📈 H: ₹5060148.0 | 📉 L: ₹4755686.0 <br>⚡ BNB: ₹45698.56 | 📈 H: ₹46531.89 | 📉 L: ₹44532.93 <br></p>
+<p align="center">🪙 USDC: ₹96.93 | 📈 H: ₹96.93 | 📉 L: ₹96.42 <br>💵 USDT: ₹96.75 | 📈 H: ₹98.8 | 📉 L: ₹96.35 <br>♦ ETH: ₹157025.1 | 📈 H: ₹161923.8 | 📉 L: ₹153887.4 <br>₿ BTC: ₹4851301.0 | 📈 H: ₹5060148.0 | 📉 L: ₹4755686.0 <br>⚡ BNB: ₹45698.56 | 📈 H: ₹46531.89 | 📉 L: ₹44532.93 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
@@ -87,7 +87,7 @@
 <h5 align="center">Well, it's time to take a break from the same old "no's" and try something a little more... interesting! ✨</h5>
 
 <p align="center">
-  I'm in the middle of a very important procrastination marathon. 🛑❌ 
+  I could participate, but then who would hold up the wall over here? 🛑❌ 
 </p>
 
 </details>
