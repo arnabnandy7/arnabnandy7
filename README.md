@@ -49,9 +49,9 @@
   <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 12:25 AM, Set: 12:00 PM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:03 PM  <br>💨 <strong>Wind:</strong> 7.2 kph | 💧 <strong>Humidity:</strong> 63% | 🌡️ <strong>Feels Like:</strong> 15.5 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 12:25 AM, Set: 12:00 PM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:03 PM  <br>💨 <strong>Wind:</strong> 8.6 kph | 💧 <strong>Humidity:</strong> 69% | 🌡️ <strong>Feels Like:</strong> 14.4 °C</p>
 
-<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 217.9 <strong>PM10:</strong> 220.3</p>
+<p align="center"><strong>AQI:</strong> Very Unhealthy <strong>PM2.5:</strong> 188.6 <strong>PM10:</strong> 190.5</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2027-01-02 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 16.0 | 14.4 | 69 | 8.6 | 5 |
 | 2027-01-02 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 15.5 | 14.0 | 72 | 8.6 | 6 |
 | 2027-01-02 03:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 15.2 | 13.8 | 75 | 8.6 | 7 |
 | 2027-01-02 04:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 14.9 | 13.5 | 76 | 8.3 | 8 |
@@ -71,11 +70,12 @@
 | 2027-01-02 08:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 18.2 | 17.2 | 65 | 7.6 | 5 |
 | 2027-01-02 09:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 20.1 | 18.9 | 59 | 9.4 | 3 |
 | 2027-01-02 10:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 21.9 | 20.6 | 53 | 9.7 | 2 |
+| 2027-01-02 11:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/113.png) Sunny | 23.4 | 22.0 | 48 | 10.4 | 1 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.9 | 📈 H: ₹96.97 | 📉 L: ₹96.8 <br>💵 USDT: ₹97.16 | 📈 H: ₹97.72 | 📉 L: ₹96.71 <br>♦ ETH: ₹156569.4 | 📈 H: ₹159852.3 | 📉 L: ₹153887.4 <br>₿ BTC: ₹4758496.0 | 📈 H: ₹4883292.0 | 📉 L: ₹4758496.0 <br>⚡ BNB: ₹45879.5 | 📈 H: ₹45939.81 | 📉 L: ₹44689.85 <br></p>
+<p align="center">🪙 USDC: ₹96.9 | 📈 H: ₹96.97 | 📉 L: ₹96.8 <br>💵 USDT: ₹97.16 | 📈 H: ₹97.72 | 📉 L: ₹96.71 <br>♦ ETH: ₹155956.4 | 📈 H: ₹159852.3 | 📉 L: ₹154251.3 <br>₿ BTC: ₹4768147.0 | 📈 H: ₹4883292.0 | 📉 L: ₹4758496.0 <br>⚡ BNB: ₹45879.5 | 📈 H: ₹45939.81 | 📉 L: ₹44689.85 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
