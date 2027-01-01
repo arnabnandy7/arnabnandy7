@@ -46,12 +46,12 @@
 
 <p align="center">Kolkata, India - 01/01/2027</p>
 <p align="center">
-  <img src="https://cdn.weatherapi.com/weather/64x64/day/149.png" alt="Smoky haze weather icon"/><br/>
+  <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Smoky haze weather icon"/><br/>
   Smoky haze (ধোঁয়াটে আবহাওয়া)
 </p>
-<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 12:25 AM, Set: 12:00 PM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:03 PM  <br>💨 <strong>Wind:</strong> 11.9 kph | 💧 <strong>Humidity:</strong> 35% | 🌡️ <strong>Feels Like:</strong> 21.0 °C</p>
+<p align="center">🌙 <strong>Moon Phase:</strong> Waning Crescent (Rise: 12:25 AM, Set: 12:00 PM)  <br>🌅 <strong>Sunrise:</strong> 06:16 AM | <strong>Sunset:</strong> 05:03 PM  <br>💨 <strong>Wind:</strong> 9.7 kph | 💧 <strong>Humidity:</strong> 39% | 🌡️ <strong>Feels Like:</strong> 21.0 °C</p>
 
-<p align="center"><strong>AQI:</strong> Unhealthy for sensitive group <strong>PM2.5:</strong> 54.0 <strong>PM10:</strong> 55.9</p>
+<p align="center"><strong>AQI:</strong> Unhealthy for sensitive group <strong>PM2.5:</strong> 55.2 <strong>PM10:</strong> 57.2</p>
 
 <details>
   <summary align="center"><strong>Live dashboards and profile experiments</strong></summary>
@@ -61,7 +61,6 @@
 
 | Time | Condition | Temp (°C) | Feels (°C) | Humidity (%) | Wind (kph) | Rain (%) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 2027-01-01 16:00 | ![](https://cdn.weatherapi.com/weather/64x64/day/149.png) Smoky haze | 21.8 | 20.6 | 45 | 6.1 | 3 |
 | 2027-01-01 17:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 20.4 | 19.7 | 50 | 3.6 | 3 |
 | 2027-01-01 18:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.7 | 19.1 | 53 | 2.9 | 3 |
 | 2027-01-01 19:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 19.0 | 18.7 | 56 | 1.8 | 3 |
@@ -71,11 +70,12 @@
 | 2027-01-01 23:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/155.png) Severe smog | 16.8 | 15.6 | 66 | 6.5 | 5 |
 | 2027-01-02 00:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/113.png) Clear | 16.4 | 15.0 | 67 | 7.6 | 5 |
 | 2027-01-02 01:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 15.9 | 14.4 | 70 | 8.6 | 6 |
+| 2027-01-02 02:00 | ![](https://cdn.weatherapi.com/weather/64x64/night/149.png) Smoky haze | 15.5 | 14.0 | 72 | 8.6 | 6 |
 
 
 <h3 align="center">⛓️ Cryptocurrency Prices</h3>
 
-<p align="center">🪙 USDC: ₹96.93 | 📈 H: ₹96.93 | 📉 L: ₹96.42 <br>💵 USDT: ₹97.49 | 📈 H: ₹97.92 | 📉 L: ₹96.35 <br>♦ ETH: ₹159852.3 | 📈 H: ₹160982.6 | 📉 L: ₹153887.4 <br>₿ BTC: ₹4804869.0 | 📈 H: ₹4998000.0 | 📉 L: ₹4755686.0 <br>⚡ BNB: ₹44965.45 | 📈 H: ₹45950.0 | 📉 L: ₹44602.88 <br></p>
+<p align="center">🪙 USDC: ₹96.93 | 📈 H: ₹96.93 | 📉 L: ₹96.42 <br>💵 USDT: ₹97.05 | 📈 H: ₹97.92 | 📉 L: ₹96.35 <br>♦ ETH: ₹157028.3 | 📈 H: ₹160982.6 | 📉 L: ₹153887.4 <br>₿ BTC: ₹4808709.0 | 📈 H: ₹4998000.0 | 📉 L: ₹4755686.0 <br>⚡ BNB: ₹44965.45 | 📈 H: ₹45950.0 | 📉 L: ₹44602.88 <br></p>
 
 <h3 align="center">🔋 Fuel Prices</h3>
 
